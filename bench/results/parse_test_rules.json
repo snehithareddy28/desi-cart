@@ -1,0 +1,6186 @@
+{
+ "metrics": {
+  "all": {
+   "n": 120,
+   "item_p": 0.759,
+   "item_r": 0.849,
+   "item_f1": 0.802,
+   "qty_acc": 0.866,
+   "brand_acc": 0.973,
+   "size_acc": 1.0,
+   "exact": 0.483
+  },
+  "hi": {
+   "n": 65,
+   "item_p": 0.808,
+   "item_r": 0.875,
+   "item_f1": 0.84,
+   "qty_acc": 0.848,
+   "brand_acc": 0.962,
+   "size_acc": 1.0,
+   "exact": 0.523
+  },
+  "typo": {
+   "n": 4,
+   "item_p": 0.733,
+   "item_r": 0.786,
+   "item_f1": 0.759,
+   "qty_acc": 0.818,
+   "brand_acc": 1.0,
+   "size_acc": 1.0,
+   "exact": 0.0
+  },
+  "fraction": {
+   "n": 31,
+   "item_p": 0.816,
+   "item_r": 0.849,
+   "item_f1": 0.832,
+   "qty_acc": 0.887,
+   "brand_acc": 1.0,
+   "size_acc": 1.0,
+   "exact": 0.548
+  },
+  "postfix_qty": {
+   "n": 88,
+   "item_p": 0.709,
+   "item_r": 0.804,
+   "item_f1": 0.754,
+   "qty_acc": 0.921,
+   "brand_acc": 0.969,
+   "size_acc": 1.0,
+   "exact": 0.455
+  },
+  "brand": {
+   "n": 44,
+   "item_p": 0.732,
+   "item_r": 0.822,
+   "item_f1": 0.774,
+   "qty_acc": 0.917,
+   "brand_acc": 0.917,
+   "size_acc": 1.0,
+   "exact": 0.477
+  },
+  "hard": {
+   "n": 22,
+   "item_p": 0.744,
+   "item_r": 0.821,
+   "item_f1": 0.78,
+   "qty_acc": 0.812,
+   "brand_acc": 0.938,
+   "size_acc": 1.0,
+   "exact": 0.364
+  },
+  "negation": {
+   "n": 6,
+   "item_p": 0.538,
+   "item_r": 1.0,
+   "item_f1": 0.7,
+   "qty_acc": 1.0,
+   "brand_acc": 1.0,
+   "size_acc": 1.0,
+   "exact": 0.0
+  },
+  "correction": {
+   "n": 7,
+   "item_p": 0.5,
+   "item_r": 0.889,
+   "item_f1": 0.64,
+   "qty_acc": 0.25,
+   "brand_acc": 1.0,
+   "size_acc": 1.0,
+   "exact": 0.0
+  },
+  "distributive": {
+   "n": 3,
+   "item_p": 1.0,
+   "item_r": 1.0,
+   "item_f1": 1.0,
+   "qty_acc": 0.0,
+   "brand_acc": 1.0,
+   "size_acc": 1.0,
+   "exact": 0.0
+  },
+  "no_sep": {
+   "n": 27,
+   "item_p": 0.891,
+   "item_r": 0.891,
+   "item_f1": 0.891,
+   "qty_acc": 0.825,
+   "brand_acc": 0.982,
+   "size_acc": 1.0,
+   "exact": 0.519
+  },
+  "dozen": {
+   "n": 10,
+   "item_p": 0.9,
+   "item_r": 0.9,
+   "item_f1": 0.9,
+   "qty_acc": 1.0,
+   "brand_acc": 1.0,
+   "size_acc": 1.0,
+   "exact": 0.8
+  },
+  "size_hint": {
+   "n": 11,
+   "item_p": 0.684,
+   "item_r": 0.722,
+   "item_f1": 0.703,
+   "qty_acc": 0.769,
+   "brand_acc": 0.923,
+   "size_acc": 1.0,
+   "exact": 0.273
+  },
+  "te": {
+   "n": 20,
+   "item_p": 0.675,
+   "item_r": 0.771,
+   "item_f1": 0.72,
+   "qty_acc": 0.852,
+   "brand_acc": 1.0,
+   "size_acc": 1.0,
+   "exact": 0.45
+  },
+  "kn": {
+   "n": 15,
+   "item_p": 0.7,
+   "item_r": 0.808,
+   "item_f1": 0.75,
+   "qty_acc": 0.857,
+   "brand_acc": 1.0,
+   "size_acc": 1.0,
+   "exact": 0.4
+  },
+  "ta": {
+   "n": 12,
+   "item_p": 0.667,
+   "item_r": 0.8,
+   "item_f1": 0.727,
+   "qty_acc": 1.0,
+   "brand_acc": 0.938,
+   "size_acc": 1.0,
+   "exact": 0.417
+  },
+  "en": {
+   "n": 8,
+   "item_p": 0.81,
+   "item_r": 0.944,
+   "item_f1": 0.872,
+   "qty_acc": 0.882,
+   "brand_acc": 1.0,
+   "size_acc": 1.0,
+   "exact": 0.5
+  }
+ },
+ "errors": [
+  {
+   "id": "t001",
+   "text": "pyaj 1 kilo tamatr aadha kilo n dhaniya",
+   "gold": [
+    {
+     "name": "onion",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "tomato",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 0.5,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "coriander leaves",
+     "raw": "",
+     "brand": null,
+     "qty": null,
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "onion",
+     "raw": "pyaj 1 kilo",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "tamatr",
+     "raw": "tamatr aadha kilo",
+     "brand": null,
+     "qty": {
+      "value": 0.5,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "coriander leaves",
+     "raw": "n dhaniya",
+     "brand": null,
+     "qty": null,
+     "size_hint": null,
+     "variant": "n"
+    }
+   ]
+  },
+  {
+   "id": "t003",
+   "text": "ek pav makkhan",
+   "gold": [
+    {
+     "name": "butter",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 0.25,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "pav bread",
+     "raw": "ek pav",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "butter",
+     "raw": "makkhan",
+     "brand": null,
+     "qty": null,
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t004",
+   "text": "4 pav aur 1 amul butter",
+   "gold": [
+    {
+     "name": "pav",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 4.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "butter",
+     "raw": "",
+     "brand": "Amul",
+     "qty": {
+      "value": 1.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "pav bread",
+     "raw": "4 pav",
+     "brand": null,
+     "qty": {
+      "value": 4.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "butter",
+     "raw": "1 amul butter",
+     "brand": "Amul",
+     "qty": {
+      "value": 1.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t005",
+   "text": "doodh 2 litre\ndahi mat lena",
+   "gold": [
+    {
+     "name": "milk",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "milk",
+     "raw": "doodh 2 litre",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "curd",
+     "raw": "dahi mat",
+     "brand": null,
+     "qty": null,
+     "size_hint": null,
+     "variant": "mat"
+    }
+   ]
+  },
+  {
+   "id": "t006",
+   "text": "aashirvaad aata 5 kilo, nahi nahi 10 kilo",
+   "gold": [
+    {
+     "name": "atta",
+     "raw": "",
+     "brand": "Aashirvaad",
+     "qty": {
+      "value": 10.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "atta",
+     "raw": "aashirvaad aata 5 kilo",
+     "brand": "Aashirvaad",
+     "qty": {
+      "value": 5.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "nahi nahi",
+     "raw": "nahi nahi 10 kilo",
+     "brand": null,
+     "qty": {
+      "value": 10.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t007",
+   "text": "aloo pyaaz tamatar teeno ek ek kilo",
+   "gold": [
+    {
+     "name": "potato",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "onion",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "tomato",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "potato",
+     "raw": "aloo",
+     "brand": null,
+     "qty": null,
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "onion",
+     "raw": "pyaaz",
+     "brand": null,
+     "qty": null,
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "tomato",
+     "raw": "tamatar teeno ek",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": "teeno"
+    }
+   ]
+  },
+  {
+   "id": "t012",
+   "text": "dhai sau gram paneer",
+   "gold": [
+    {
+     "name": "paneer",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 250.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "paneer",
+     "raw": "dhai sau gram paneer",
+     "brand": null,
+     "qty": {
+      "value": 2.5,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t015",
+   "text": "surf excel 1kg n vim bar 2",
+   "gold": [
+    {
+     "name": "detergent powder",
+     "raw": "",
+     "brand": "Surf Excel",
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "dishwash bar",
+     "raw": "",
+     "brand": "Vim",
+     "qty": {
+      "value": 2.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "detergent powder",
+     "raw": "surf excel 1 kg",
+     "brand": "Surf Excel",
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "n bar",
+     "raw": "n vim bar 2",
+     "brand": "Vim",
+     "qty": {
+      "value": 2.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t018",
+   "text": "haldiram bhujia family pack",
+   "gold": [
+    {
+     "name": "bhujia",
+     "raw": "",
+     "brand": "Haldiram's",
+     "qty": null,
+     "size_hint": "large",
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "bhujia",
+     "raw": "haldiram bhujia family pack",
+     "brand": "Haldiram's",
+     "qty": {
+      "value": 1.0,
+      "unit": "pack"
+     },
+     "size_hint": "large",
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t021",
+   "text": "mother dairy full cream 1 litre n toned 2 packet",
+   "gold": [
+    {
+     "name": "full cream milk",
+     "raw": "",
+     "brand": "Mother Dairy",
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "toned milk",
+     "raw": "",
+     "brand": "Mother Dairy",
+     "qty": {
+      "value": 2.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "mother dairy",
+     "raw": "mother dairy full cream 1 litre",
+     "brand": "Mother Dairy",
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": "full cream"
+    },
+    {
+     "name": "n",
+     "raw": "n toned 2 packet",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": "toned"
+    }
+   ]
+  },
+  {
+   "id": "t024",
+   "text": "parle g 5 packet britannia marie 2",
+   "gold": [
+    {
+     "name": "glucose biscuits",
+     "raw": "",
+     "brand": "Parle",
+     "qty": {
+      "value": 5.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "marie biscuits",
+     "raw": "",
+     "brand": "Britannia",
+     "qty": {
+      "value": 2.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "biscuits",
+     "raw": "parle g 5",
+     "brand": "Parle",
+     "qty": {
+      "value": 5.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "biscuits",
+     "raw": "packet britannia marie 2",
+     "brand": "Britannia",
+     "qty": {
+      "value": 2.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t028",
+   "text": "haldi chota packet n mirchi powder 200g",
+   "gold": [
+    {
+     "name": "turmeric powder",
+     "raw": "",
+     "brand": null,
+     "qty": null,
+     "size_hint": "small",
+     "variant": null
+    },
+    {
+     "name": "red chilli powder",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 200.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "turmeric powder",
+     "raw": "haldi chota packet n",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "pack"
+     },
+     "size_hint": "small",
+     "variant": "n"
+    },
+    {
+     "name": "green chilli",
+     "raw": "mirchi powder 200 g",
+     "brand": null,
+     "qty": {
+      "value": 200.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": "powder"
+    }
+   ]
+  },
+  {
+   "id": "t029",
+   "text": "dahi 500 gm nandini ka",
+   "gold": [
+    {
+     "name": "curd",
+     "raw": "",
+     "brand": "Nandini",
+     "qty": {
+      "value": 500.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "curd",
+     "raw": "dahi 500 gm",
+     "brand": null,
+     "qty": {
+      "value": 500.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "milk",
+     "raw": "nandini",
+     "brand": "Nandini",
+     "qty": null,
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t033",
+   "text": "1kg chini nahi 2kg",
+   "gold": [
+    {
+     "name": "sugar",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "sugar",
+     "raw": "1 kg chini nahi",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": "nahi"
+    }
+   ]
+  },
+  {
+   "id": "t036",
+   "text": "aloo 3kg pyaj 2kg lahsun 1/4 kg",
+   "gold": [
+    {
+     "name": "potato",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 3.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "onion",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "garlic",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 0.25,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "potato",
+     "raw": "aloo 3 kg",
+     "brand": null,
+     "qty": {
+      "value": 3.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "onion",
+     "raw": "pyaj 2 kg",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "garlic",
+     "raw": "lahsun 1",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t037",
+   "text": "ghee 1 litre amul ka",
+   "gold": [
+    {
+     "name": "ghee",
+     "raw": "",
+     "brand": "Amul",
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "ghee",
+     "raw": "ghee 1 litre",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "amul",
+     "raw": "amul",
+     "brand": "Amul",
+     "qty": null,
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t041",
+   "text": "rin bar 4, surf excel matic liquid 1 litre",
+   "gold": [
+    {
+     "name": "detergent bar",
+     "raw": "",
+     "brand": "Rin",
+     "qty": {
+      "value": 4.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "liquid detergent",
+     "raw": "",
+     "brand": "Surf Excel",
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "bar",
+     "raw": "rin bar 4",
+     "brand": "Rin",
+     "qty": {
+      "value": 4.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "matic liquid",
+     "raw": "surf excel matic liquid 1 litre",
+     "brand": "Surf Excel",
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t044",
+   "text": "haldiram aloo bhujia 1 bada packet",
+   "gold": [
+    {
+     "name": "bhujia",
+     "raw": "",
+     "brand": "Haldiram's",
+     "qty": {
+      "value": 1.0,
+      "unit": "pack"
+     },
+     "size_hint": "large",
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "potato",
+     "raw": "haldiram aloo",
+     "brand": "Haldiram's",
+     "qty": null,
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "bhujia",
+     "raw": "bhujia 1 bada packet",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "pack"
+     },
+     "size_hint": "large",
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t045",
+   "text": "dahi mat lana sirf paneer 200g",
+   "gold": [
+    {
+     "name": "paneer",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 200.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "curd",
+     "raw": "dahi mat lana sirf",
+     "brand": null,
+     "qty": null,
+     "size_hint": null,
+     "variant": "mat lana sirf"
+    },
+    {
+     "name": "paneer",
+     "raw": "paneer 200 g",
+     "brand": null,
+     "qty": {
+      "value": 200.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t049",
+   "text": "nescafe chota wala 1 n bru bada",
+   "gold": [
+    {
+     "name": "instant coffee",
+     "raw": "",
+     "brand": "Nescafe",
+     "qty": {
+      "value": 1.0,
+      "unit": "pc"
+     },
+     "size_hint": "small",
+     "variant": null
+    },
+    {
+     "name": "instant coffee",
+     "raw": "",
+     "brand": "Bru",
+     "qty": null,
+     "size_hint": "large",
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "coffee",
+     "raw": "nescafe chota 1",
+     "brand": "Nescafe",
+     "qty": {
+      "value": 1.0,
+      "unit": "pc"
+     },
+     "size_hint": "small",
+     "variant": null
+    },
+    {
+     "name": "n",
+     "raw": "n bru bada",
+     "brand": "Bru",
+     "qty": null,
+     "size_hint": "large",
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t050",
+   "text": "dhoodh 1 litre, makhan 100 gm, dahi 400 gm, bread 1, ande 6, pyaaz 1 kilo, tamatr aadha kilo",
+   "gold": [
+    {
+     "name": "milk",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "butter",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 100.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "curd",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 400.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "bread",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "eggs",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 6.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "onion",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "tomato",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 0.5,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "dhoodh",
+     "raw": "dhoodh 1 litre",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "butter",
+     "raw": "makhan 100 gm",
+     "brand": null,
+     "qty": {
+      "value": 100.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "curd",
+     "raw": "dahi 400 gm",
+     "brand": null,
+     "qty": {
+      "value": 400.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "bread",
+     "raw": "bread 1",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "eggs",
+     "raw": "ande 6",
+     "brand": null,
+     "qty": {
+      "value": 6.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "onion",
+     "raw": "pyaaz 1 kilo",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "tamatr",
+     "raw": "tamatr aadha kilo",
+     "brand": null,
+     "qty": {
+      "value": 0.5,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t051",
+   "text": "2 kg tamatar nahi nahi 1 kg",
+   "gold": [
+    {
+     "name": "tomato",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "tomato",
+     "raw": "2 kg tamatar nahi nahi",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": "nahi nahi"
+    }
+   ]
+  },
+  {
+   "id": "t052",
+   "text": "pyaaz aloo dono 2 2 kilo",
+   "gold": [
+    {
+     "name": "onion",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "potato",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "onion",
+     "raw": "pyaaz",
+     "brand": null,
+     "qty": null,
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "potato",
+     "raw": "aloo dono 2",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": "dono"
+    }
+   ]
+  },
+  {
+   "id": "t053",
+   "text": "sabun 2 dettol wala aur 1 lifebuoy",
+   "gold": [
+    {
+     "name": "bath soap",
+     "raw": "",
+     "brand": "Dettol",
+     "qty": {
+      "value": 2.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "bath soap",
+     "raw": "",
+     "brand": "Lifebuoy",
+     "qty": {
+      "value": 1.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "bath soap",
+     "raw": "sabun 2",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "antiseptic liquid",
+     "raw": "dettol",
+     "brand": "Dettol",
+     "qty": null,
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "bath soap",
+     "raw": "1 lifebuoy",
+     "brand": "Lifebuoy",
+     "qty": {
+      "value": 1.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t055",
+   "text": "lays 3 packet n thums up 2 litre",
+   "gold": [
+    {
+     "name": "chips",
+     "raw": "",
+     "brand": "Lay's",
+     "qty": {
+      "value": 3.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "soft drink",
+     "raw": "",
+     "brand": "Thums Up",
+     "qty": {
+      "value": 2.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "potato chips",
+     "raw": "lays 3 packet",
+     "brand": "Lay's",
+     "qty": {
+      "value": 3.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "n",
+     "raw": "n thums up 2 litre",
+     "brand": "Thums Up",
+     "qty": {
+      "value": 2.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t059",
+   "text": "bhaiya 2 litre doodh aur 1 pav makhan bhejo",
+   "gold": [
+    {
+     "name": "milk",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "butter",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 0.25,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "milk",
+     "raw": "2 litre doodh",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "pav bread",
+     "raw": "1 pav",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "butter",
+     "raw": "makhan bhejo",
+     "brand": null,
+     "qty": null,
+     "size_hint": null,
+     "variant": "bhejo"
+    }
+   ]
+  },
+  {
+   "id": "t060",
+   "text": "pav 1 packet aur pav kilo matar",
+   "gold": [
+    {
+     "name": "pav",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "green peas",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 0.25,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "pav bread",
+     "raw": "pav 1 packet",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "green peas",
+     "raw": "pav kilo matar",
+     "brand": null,
+     "qty": {
+      "value": 0.25,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t061",
+   "text": "nariyal 2 aur parachute nariyal tel 1 bottle",
+   "gold": [
+    {
+     "name": "coconut",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "coconut oil",
+     "raw": "",
+     "brand": "Parachute",
+     "qty": {
+      "value": 1.0,
+      "unit": "bottle"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "coconut",
+     "raw": "nariyal 2",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "coconut",
+     "raw": "parachute nariyal",
+     "brand": null,
+     "qty": null,
+     "size_hint": null,
+     "variant": "parachute"
+    },
+    {
+     "name": "cooking oil",
+     "raw": "tel 1 bottle",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "bottle"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t063",
+   "text": "amul gold 1 ltr amul taaza 1 ltr",
+   "gold": [
+    {
+     "name": "full cream milk",
+     "raw": "",
+     "brand": "Amul",
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "toned milk",
+     "raw": "",
+     "brand": "Amul",
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "gold",
+     "raw": "amul gold 1 ltr",
+     "brand": "Amul",
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "toned milk",
+     "raw": "amul taaza 1 ltr",
+     "brand": "Amul",
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t064",
+   "text": "sawa sau gram kaju aur kishmish 100g",
+   "gold": [
+    {
+     "name": "cashew",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 125.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "raisins",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 100.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "cashews",
+     "raw": "sawa sau gram kaju",
+     "brand": null,
+     "qty": {
+      "value": 1.25,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "raisins",
+     "raw": "kishmish 100 g",
+     "brand": null,
+     "qty": {
+      "value": 100.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t065",
+   "text": "vim bar 3 n scotch brite 2\ncolgate 2 chote",
+   "gold": [
+    {
+     "name": "dishwash bar",
+     "raw": "",
+     "brand": "Vim",
+     "qty": {
+      "value": 3.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "scrub pad",
+     "raw": "",
+     "brand": "Scotch-Brite",
+     "qty": {
+      "value": 2.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "toothpaste",
+     "raw": "",
+     "brand": "Colgate",
+     "qty": {
+      "value": 2.0,
+      "unit": "pc"
+     },
+     "size_hint": "small",
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "bar",
+     "raw": "vim bar 3",
+     "brand": "Vim",
+     "qty": {
+      "value": 3.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "n scotch brite",
+     "raw": "n scotch brite 2",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "toothpaste",
+     "raw": "colgate 2 chote",
+     "brand": "Colgate",
+     "qty": {
+      "value": 2.0,
+      "unit": "pc"
+     },
+     "size_hint": "small",
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t070",
+   "text": "sona masoori biyyam 25 kg bag",
+   "gold": [
+    {
+     "name": "sona masoori rice",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 25.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "sona masoori rice",
+     "raw": "sona masoori",
+     "brand": null,
+     "qty": null,
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "rice",
+     "raw": "biyyam 25 kg",
+     "brand": null,
+     "qty": {
+      "value": 25.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t071",
+   "text": "kothimeera 2 kattalu pachi mirchi 100 grams",
+   "gold": [
+    {
+     "name": "coriander leaves",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "bunch"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "green chilli",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 100.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "kothimeera",
+     "raw": "kothimeera 2",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "green chilli",
+     "raw": "kattalu pachi mirchi 100 grams",
+     "brand": null,
+     "qty": {
+      "value": 100.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": "kattalu pachi"
+    }
+   ]
+  },
+  {
+   "id": "t072",
+   "text": "allam pavu kilo velluli pavu kilo",
+   "gold": [
+    {
+     "name": "ginger",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 0.25,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "garlic",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 0.25,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "ginger",
+     "raw": "allam pavu kilo velluli pavu",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": "pavu velluli pavu"
+    }
+   ]
+  },
+  {
+   "id": "t074",
+   "text": "aloo 2 kg, ullipayalu vaddu",
+   "gold": [
+    {
+     "name": "potato",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "potato",
+     "raw": "aloo 2 kg",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "onion",
+     "raw": "ullipayalu vaddu",
+     "brand": null,
+     "qty": null,
+     "size_hint": null,
+     "variant": "vaddu"
+    }
+   ]
+  },
+  {
+   "id": "t076",
+   "text": "freedom sunflower nune 1 litre",
+   "gold": [
+    {
+     "name": "sunflower oil",
+     "raw": "",
+     "brand": "Freedom",
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "sunflower oil",
+     "raw": "freedom sunflower",
+     "brand": "Freedom",
+     "qty": null,
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "cooking oil",
+     "raw": "nune 1 litre",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t077",
+   "text": "chakkera 2 kilo kaadu kaadu 1 kilo",
+   "gold": [
+    {
+     "name": "sugar",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "sugar",
+     "raw": "chakkera 2 kilo",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "kaadu kaadu",
+     "raw": "kaadu kaadu 1 kilo",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t079",
+   "text": "maggi 4 packets teesukura, lays 2 kuda",
+   "gold": [
+    {
+     "name": "noodles",
+     "raw": "",
+     "brand": "Maggi",
+     "qty": {
+      "value": 4.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "chips",
+     "raw": "",
+     "brand": "Lay's",
+     "qty": {
+      "value": 2.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "noodles",
+     "raw": "maggi 4 packets",
+     "brand": "Maggi",
+     "qty": {
+      "value": 4.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "teesukura",
+     "raw": "teesukura",
+     "brand": null,
+     "qty": null,
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "potato chips",
+     "raw": "lays 2",
+     "brand": "Lay's",
+     "qty": {
+      "value": 2.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "kuda",
+     "raw": "kuda",
+     "brand": null,
+     "qty": null,
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t080",
+   "text": "uppu 1 kg, pasupu chinna packet",
+   "gold": [
+    {
+     "name": "salt",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "turmeric powder",
+     "raw": "",
+     "brand": null,
+     "qty": null,
+     "size_hint": "small",
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "salt",
+     "raw": "uppu 1 kg",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "pasupu",
+     "raw": "pasupu chinna packet",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "pack"
+     },
+     "size_hint": "small",
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t082",
+   "text": "tomatolu okatinnara kilo",
+   "gold": [
+    {
+     "name": "tomato",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.5,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "tomatolu okatinnara",
+     "raw": "tomatolu okatinnara kilo",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t084",
+   "text": "kobbari kaya rendu, karivepaku konchem",
+   "gold": [
+    {
+     "name": "coconut",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "curry leaves",
+     "raw": "",
+     "brand": null,
+     "qty": null,
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "kobbari kaya",
+     "raw": "kobbari kaya rendu",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "curry leaves",
+     "raw": "karivepaku konchem",
+     "brand": null,
+     "qty": null,
+     "size_hint": null,
+     "variant": "konchem"
+    }
+   ]
+  },
+  {
+   "id": "t085",
+   "text": "dosa pindi 1 kg, idli rava ara kilo, palu 2 packets, gudlu 6, kothimeera",
+   "gold": [
+    {
+     "name": "dosa batter",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "idli rava",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 0.5,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "milk",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "eggs",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 6.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "coriander leaves",
+     "raw": "",
+     "brand": null,
+     "qty": null,
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "dosa pindi",
+     "raw": "dosa pindi 1 kg",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "sooji",
+     "raw": "idli rava ara kilo",
+     "brand": null,
+     "qty": {
+      "value": 0.5,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": "idli"
+    },
+    {
+     "name": "milk",
+     "raw": "palu 2 packets",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "eggs",
+     "raw": "gudlu 6",
+     "brand": null,
+     "qty": {
+      "value": 6.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "kothimeera",
+     "raw": "kothimeera",
+     "brand": null,
+     "qty": null,
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t087",
+   "text": "eerulli ondu kilo tamaate ardha kilo",
+   "gold": [
+    {
+     "name": "onion",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "tomato",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 0.5,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "onion",
+     "raw": "eerulli ondu kilo",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "tamaate",
+     "raw": "tamaate ardha kilo",
+     "brand": null,
+     "qty": {
+      "value": 0.5,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t091",
+   "text": "kottambari soppu eradu kattu, hasi menasinakai 100 gram",
+   "gold": [
+    {
+     "name": "coriander leaves",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "bunch"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "green chilli",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 100.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "coriander leaves",
+     "raw": "kottambari soppu eradu",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "kattu",
+     "raw": "kattu",
+     "brand": null,
+     "qty": null,
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "green chilli",
+     "raw": "hasi menasinakai 100 gram",
+     "brand": null,
+     "qty": {
+      "value": 100.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": "hasi"
+    }
+   ]
+  },
+  {
+   "id": "t092",
+   "text": "aalugadde 2 kilo, eerulli beda",
+   "gold": [
+    {
+     "name": "potato",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "potato",
+     "raw": "aalugadde 2 kilo",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "onion",
+     "raw": "eerulli beda",
+     "brand": null,
+     "qty": null,
+     "size_hint": null,
+     "variant": "beda"
+    }
+   ]
+  },
+  {
+   "id": "t093",
+   "text": "baale hannu 1 dozen sebu 1 kg",
+   "gold": [
+    {
+     "name": "banana",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "dozen"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "apple",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "banana",
+     "raw": "baale hannu 1 dozen",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "dozen"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "sebu",
+     "raw": "sebu 1 kg",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t094",
+   "text": "MTR rava idli mix 2 packet",
+   "gold": [
+    {
+     "name": "rava idli mix",
+     "raw": "",
+     "brand": "MTR",
+     "qty": {
+      "value": 2.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "sooji",
+     "raw": "mtr rava idli mix 2 packet",
+     "brand": "MTR",
+     "qty": {
+      "value": 2.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": "idli mix"
+    }
+   ]
+  },
+  {
+   "id": "t096",
+   "text": "shunti 100 g bellulli 200 g kariberu ondu kattu",
+   "gold": [
+    {
+     "name": "ginger",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 100.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "garlic",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 200.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "curry leaves",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "bunch"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "ginger",
+     "raw": "shunti 100 g",
+     "brand": null,
+     "qty": {
+      "value": 100.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "garlic",
+     "raw": "bellulli 200 g",
+     "brand": null,
+     "qty": {
+      "value": 200.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "kariberu",
+     "raw": "kariberu ondu",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "kattu",
+     "raw": "kattu",
+     "brand": null,
+     "qty": null,
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t097",
+   "text": "ragi hittu 1 kg",
+   "gold": [
+    {
+     "name": "ragi flour",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "ragi hittu",
+     "raw": "ragi hittu 1 kg",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t098",
+   "text": "uppu ondu packet, sakkare eradu kilo alla mooru kilo",
+   "gold": [
+    {
+     "name": "salt",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "sugar",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 3.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "salt",
+     "raw": "uppu ondu packet",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "sugar",
+     "raw": "sakkare eradu kilo",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "alla",
+     "raw": "alla mooru kilo",
+     "brand": null,
+     "qty": {
+      "value": 3.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t100",
+   "text": "eerulli aalugadde eradu eradu kilo",
+   "gold": [
+    {
+     "name": "onion",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "potato",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "onion",
+     "raw": "eerulli",
+     "brand": null,
+     "qty": null,
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "potato",
+     "raw": "aalugadde eradu",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t102",
+   "text": "aavin paal 2 packet thayir 1",
+   "gold": [
+    {
+     "name": "milk",
+     "raw": "",
+     "brand": "Aavin",
+     "qty": {
+      "value": 2.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "curd",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "milk",
+     "raw": "aavin paal 2 packet",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": "aavin"
+    },
+    {
+     "name": "curd",
+     "raw": "thayir 1",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t103",
+   "text": "thuvaram paruppu 1 kg paasi paruppu kaal kilo",
+   "gold": [
+    {
+     "name": "toor dal",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "moong dal",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 0.25,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "toor dal",
+     "raw": "thuvaram paruppu 1 kg",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "toor dal",
+     "raw": "paasi paruppu kaal kilo",
+     "brand": null,
+     "qty": {
+      "value": 0.25,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": "paasi"
+    }
+   ]
+  },
+  {
+   "id": "t106",
+   "text": "kothamalli rendu kattu, pachai milagai 100 g",
+   "gold": [
+    {
+     "name": "coriander leaves",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "bunch"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "green chilli",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 100.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "coriander leaves",
+     "raw": "kothamalli rendu",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "kattu",
+     "raw": "kattu",
+     "brand": null,
+     "qty": null,
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "green chilli",
+     "raw": "pachai milagai 100 g",
+     "brand": null,
+     "qty": {
+      "value": 100.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t108",
+   "text": "urulai kizhangu 2 kg, vengayam venaam",
+   "gold": [
+    {
+     "name": "potato",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "potato",
+     "raw": "urulai kizhangu 2 kg",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "onion",
+     "raw": "vengayam venaam",
+     "brand": null,
+     "qty": null,
+     "size_hint": null,
+     "variant": "venaam"
+    }
+   ]
+  },
+  {
+   "id": "t109",
+   "text": "idhayam nallennai 1 litre",
+   "gold": [
+    {
+     "name": "sesame oil",
+     "raw": "",
+     "brand": "Idhayam",
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "idhayam nallennai",
+     "raw": "idhayam nallennai 1 litre",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t110",
+   "text": "seeni 2 kilo illa illa 1 kilo podhum",
+   "gold": [
+    {
+     "name": "sugar",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "seeni",
+     "raw": "seeni 2 kilo",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "illa illa",
+     "raw": "illa illa 1 kilo",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "podhum",
+     "raw": "podhum",
+     "brand": null,
+     "qty": null,
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t111",
+   "text": "vaazhaipazham oru dozen",
+   "gold": [
+    {
+     "name": "banana",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "dozen"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "vaazhaipazham",
+     "raw": "vaazhaipazham oru dozen",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "dozen"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t116",
+   "text": "one big Surf Excel and 2 Vim bars",
+   "gold": [
+    {
+     "name": "detergent powder",
+     "raw": "",
+     "brand": "Surf Excel",
+     "qty": {
+      "value": 1.0,
+      "unit": "pc"
+     },
+     "size_hint": "large",
+     "variant": null
+    },
+    {
+     "name": "dishwash bar",
+     "raw": "",
+     "brand": "Vim",
+     "qty": {
+      "value": 2.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "detergent powder",
+     "raw": "one big surf excel",
+     "brand": "Surf Excel",
+     "qty": {
+      "value": 1.0,
+      "unit": "pc"
+     },
+     "size_hint": "large",
+     "variant": null
+    },
+    {
+     "name": "bars",
+     "raw": "2 vim bars",
+     "brand": "Vim",
+     "qty": {
+      "value": 2.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t118",
+   "text": "get curd 400g, paneer 200g, no butter",
+   "gold": [
+    {
+     "name": "curd",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 400.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "paneer",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 200.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "curd",
+     "raw": "curd 400 g",
+     "brand": null,
+     "qty": {
+      "value": 400.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "paneer",
+     "raw": "paneer 200 g",
+     "brand": null,
+     "qty": {
+      "value": 200.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "no butter",
+     "raw": "no butter",
+     "brand": null,
+     "qty": null,
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t119",
+   "text": "quarter kg green chillies and half kg ginger, sorry, 100g ginger",
+   "gold": [
+    {
+     "name": "green chilli",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 0.25,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "ginger",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 100.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "green chilli",
+     "raw": "quarter kg green chillies",
+     "brand": null,
+     "qty": {
+      "value": 0.25,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "ginger",
+     "raw": "half kg ginger",
+     "brand": null,
+     "qty": {
+      "value": 0.5,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "sorry",
+     "raw": "sorry",
+     "brand": null,
+     "qty": null,
+     "size_hint": null,
+     "variant": null
+    },
+    {
+     "name": "ginger",
+     "raw": "100 g ginger",
+     "brand": null,
+     "qty": {
+      "value": 100.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  },
+  {
+   "id": "t120",
+   "text": "Britannia bread small one and 6 eggs",
+   "gold": [
+    {
+     "name": "bread",
+     "raw": "",
+     "brand": "Britannia",
+     "qty": null,
+     "size_hint": "small",
+     "variant": null
+    },
+    {
+     "name": "eggs",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 6.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "bread",
+     "raw": "britannia bread small one",
+     "brand": "Britannia",
+     "qty": {
+      "value": 1.0,
+      "unit": "pc"
+     },
+     "size_hint": "small",
+     "variant": null
+    },
+    {
+     "name": "eggs",
+     "raw": "6 eggs",
+     "brand": null,
+     "qty": {
+      "value": 6.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    }
+   ]
+  }
+ ],
+ "system": "rules",
+ "latency_p50_s": 0.0001,
+ "latency_p95_s": 0.0003,
+ "tokens_total": 0,
+ "wall_s": 0.1,
+ "predictions": {
+  "t001": [
+   {
+    "name": "onion",
+    "raw": "pyaj 1 kilo",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "tamatr",
+    "raw": "tamatr aadha kilo",
+    "brand": null,
+    "qty": {
+     "value": 0.5,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "coriander leaves",
+    "raw": "n dhaniya",
+    "brand": null,
+    "qty": null,
+    "size_hint": null,
+    "variant": "n"
+   }
+  ],
+  "t002": [
+   {
+    "name": "toned milk",
+    "raw": "2 packet amul taaza bhej",
+    "brand": "Amul",
+    "qty": {
+     "value": 2.0,
+     "unit": "pack"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t003": [
+   {
+    "name": "pav bread",
+    "raw": "ek pav",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "butter",
+    "raw": "makkhan",
+    "brand": null,
+    "qty": null,
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t004": [
+   {
+    "name": "pav bread",
+    "raw": "4 pav",
+    "brand": null,
+    "qty": {
+     "value": 4.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "butter",
+    "raw": "1 amul butter",
+    "brand": "Amul",
+    "qty": {
+     "value": 1.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t005": [
+   {
+    "name": "milk",
+    "raw": "doodh 2 litre",
+    "brand": null,
+    "qty": {
+     "value": 2.0,
+     "unit": "l"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "curd",
+    "raw": "dahi mat",
+    "brand": null,
+    "qty": null,
+    "size_hint": null,
+    "variant": "mat"
+   }
+  ],
+  "t006": [
+   {
+    "name": "atta",
+    "raw": "aashirvaad aata 5 kilo",
+    "brand": "Aashirvaad",
+    "qty": {
+     "value": 5.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "nahi nahi",
+    "raw": "nahi nahi 10 kilo",
+    "brand": null,
+    "qty": {
+     "value": 10.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t007": [
+   {
+    "name": "potato",
+    "raw": "aloo",
+    "brand": null,
+    "qty": null,
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "onion",
+    "raw": "pyaaz",
+    "brand": null,
+    "qty": null,
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "tomato",
+    "raw": "tamatar teeno ek",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": "teeno"
+   }
+  ],
+  "t008": [
+   {
+    "name": "noodles",
+    "raw": "maggi 4 packet",
+    "brand": "Maggi",
+    "qty": {
+     "value": 4.0,
+     "unit": "pack"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t009": [
+   {
+    "name": "eggs",
+    "raw": "1 darjan anda",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "dozen"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t010": [
+   {
+    "name": "sugar",
+    "raw": "dedh kilo cheeni",
+    "brand": null,
+    "qty": {
+     "value": 1.5,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t011": [
+   {
+    "name": "lady finger",
+    "raw": "sawa kilo bhindi",
+    "brand": null,
+    "qty": {
+     "value": 1.25,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t012": [
+   {
+    "name": "paneer",
+    "raw": "dhai sau gram paneer",
+    "brand": null,
+    "qty": {
+     "value": 2.5,
+     "unit": "g"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t013": [
+   {
+    "name": "rice",
+    "raw": "paune do kilo chawal",
+    "brand": null,
+    "qty": {
+     "value": 1.75,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "potato",
+    "raw": "dhai kilo aloo",
+    "brand": null,
+    "qty": {
+     "value": 2.5,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t014": [
+   {
+    "name": "sunflower oil",
+    "raw": "fortune sunflower oil 1 litre",
+    "brand": "Fortune",
+    "qty": {
+     "value": 1.0,
+     "unit": "l"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t015": [
+   {
+    "name": "detergent powder",
+    "raw": "surf excel 1 kg",
+    "brand": "Surf Excel",
+    "qty": {
+     "value": 1.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "n bar",
+    "raw": "n vim bar 2",
+    "brand": "Vim",
+    "qty": {
+     "value": 2.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t016": [
+   {
+    "name": "toothpaste",
+    "raw": "colgate bada 1",
+    "brand": "Colgate",
+    "qty": {
+     "value": 1.0,
+     "unit": "pc"
+    },
+    "size_hint": "large",
+    "variant": null
+   }
+  ],
+  "t017": [
+   {
+    "name": "bath soap",
+    "raw": "dettol sabun 3",
+    "brand": "Dettol",
+    "qty": {
+     "value": 3.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t018": [
+   {
+    "name": "bhujia",
+    "raw": "haldiram bhujia family pack",
+    "brand": "Haldiram's",
+    "qty": {
+     "value": 1.0,
+     "unit": "pack"
+    },
+    "size_hint": "large",
+    "variant": null
+   }
+  ],
+  "t019": [
+   {
+    "name": "onion",
+    "raw": "pyaaz 2 kilo",
+    "brand": null,
+    "qty": {
+     "value": 2.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "onion rings",
+    "raw": "ek packet onion rings",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "pack"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t020": [
+   {
+    "name": "soft drink",
+    "raw": "2 coke",
+    "brand": "Coca-Cola",
+    "qty": {
+     "value": 2.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "soft drink",
+    "raw": "1 sprite",
+    "brand": "Sprite",
+    "qty": {
+     "value": 1.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t021": [
+   {
+    "name": "mother dairy",
+    "raw": "mother dairy full cream 1 litre",
+    "brand": "Mother Dairy",
+    "qty": {
+     "value": 1.0,
+     "unit": "l"
+    },
+    "size_hint": null,
+    "variant": "full cream"
+   },
+   {
+    "name": "n",
+    "raw": "n toned 2 packet",
+    "brand": null,
+    "qty": {
+     "value": 2.0,
+     "unit": "pack"
+    },
+    "size_hint": null,
+    "variant": "toned"
+   }
+  ],
+  "t022": [
+   {
+    "name": "lemon",
+    "raw": "nimbu 6",
+    "brand": null,
+    "qty": {
+     "value": 6.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "ginger",
+    "raw": "adrak 100 gram",
+    "brand": null,
+    "qty": {
+     "value": 100.0,
+     "unit": "g"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "garlic",
+    "raw": "lehsun 250 g",
+    "brand": null,
+    "qty": {
+     "value": 250.0,
+     "unit": "g"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t023": [
+   {
+    "name": "green chilli",
+    "raw": "hari mirch 50 gm",
+    "brand": null,
+    "qty": {
+     "value": 50.0,
+     "unit": "g"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "coriander leaves",
+    "raw": "dhaniya 1 gaddi",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "bunch"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t024": [
+   {
+    "name": "biscuits",
+    "raw": "parle g 5",
+    "brand": "Parle",
+    "qty": {
+     "value": 5.0,
+     "unit": "g"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "biscuits",
+    "raw": "packet britannia marie 2",
+    "brand": "Britannia",
+    "qty": {
+     "value": 2.0,
+     "unit": "pack"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t025": [
+   {
+    "name": "salt",
+    "raw": "tata namak 1 kilo",
+    "brand": "Tata",
+    "qty": {
+     "value": 1.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t026": [
+   {
+    "name": "toor dal",
+    "raw": "toor dal 2 kg",
+    "brand": null,
+    "qty": {
+     "value": 2.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "moong dal",
+    "raw": "moong dal 1 kg",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t027": [
+   {
+    "name": "toor dal",
+    "raw": "arhar daal 1 kilo",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t028": [
+   {
+    "name": "turmeric powder",
+    "raw": "haldi chota packet n",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "pack"
+    },
+    "size_hint": "small",
+    "variant": "n"
+   },
+   {
+    "name": "green chilli",
+    "raw": "mirchi powder 200 g",
+    "brand": null,
+    "qty": {
+     "value": 200.0,
+     "unit": "g"
+    },
+    "size_hint": null,
+    "variant": "powder"
+   }
+  ],
+  "t029": [
+   {
+    "name": "curd",
+    "raw": "dahi 500 gm",
+    "brand": null,
+    "qty": {
+     "value": 500.0,
+     "unit": "g"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "milk",
+    "raw": "nandini",
+    "brand": "Nandini",
+    "qty": null,
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t030": [
+   {
+    "name": "milk",
+    "raw": "kal subah 2 doodh packet",
+    "brand": null,
+    "qty": {
+     "value": 2.0,
+     "unit": "pack"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t031": [
+   {
+    "name": "cauliflower",
+    "raw": "aadha kilo gobi",
+    "brand": null,
+    "qty": {
+     "value": 0.5,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "cabbage",
+    "raw": "ek patta gobhi",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t032": [
+   {
+    "name": "green peas",
+    "raw": "pav kilo hari matar",
+    "brand": null,
+    "qty": {
+     "value": 0.25,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": "hari"
+   }
+  ],
+  "t033": [
+   {
+    "name": "sugar",
+    "raw": "1 kg chini nahi",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": "nahi"
+   }
+  ],
+  "t034": [
+   {
+    "name": "eggs",
+    "raw": "anda 12",
+    "brand": null,
+    "qty": {
+     "value": 12.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "bread",
+    "raw": "bread 1",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t035": [
+   {
+    "name": "banana",
+    "raw": "kela 1 darjan",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "dozen"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "apple",
+    "raw": "seb 1 kilo",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t036": [
+   {
+    "name": "potato",
+    "raw": "aloo 3 kg",
+    "brand": null,
+    "qty": {
+     "value": 3.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "onion",
+    "raw": "pyaj 2 kg",
+    "brand": null,
+    "qty": {
+     "value": 2.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "garlic",
+    "raw": "lahsun 1",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t037": [
+   {
+    "name": "ghee",
+    "raw": "ghee 1 litre",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "l"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "amul",
+    "raw": "amul",
+    "brand": "Amul",
+    "qty": null,
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t038": [
+   {
+    "name": "brown bread",
+    "raw": "britannia brown bread",
+    "brand": "Britannia",
+    "qty": null,
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "cheese",
+    "raw": "amul cheese slices",
+    "brand": "Amul",
+    "qty": null,
+    "size_hint": null,
+    "variant": "slices"
+   }
+  ],
+  "t039": [
+   {
+    "name": "tomato ketchup",
+    "raw": "maggi ketchup 1 bottle",
+    "brand": "Maggi",
+    "qty": {
+     "value": 1.0,
+     "unit": "bottle"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "noodles",
+    "raw": "maggi 6",
+    "brand": "Maggi",
+    "qty": {
+     "value": 6.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t040": [
+   {
+    "name": "liquid",
+    "raw": "vim liquid 500 ml",
+    "brand": "Vim",
+    "qty": {
+     "value": 500.0,
+     "unit": "ml"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "toilet cleaner",
+    "raw": "harpic 1",
+    "brand": "Harpic",
+    "qty": {
+     "value": 1.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t041": [
+   {
+    "name": "bar",
+    "raw": "rin bar 4",
+    "brand": "Rin",
+    "qty": {
+     "value": 4.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "matic liquid",
+    "raw": "surf excel matic liquid 1 litre",
+    "brand": "Surf Excel",
+    "qty": {
+     "value": 1.0,
+     "unit": "l"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t042": [
+   {
+    "name": "atta",
+    "raw": "teen kilo atta",
+    "brand": null,
+    "qty": {
+     "value": 3.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "rice",
+    "raw": "do kilo chawal",
+    "brand": null,
+    "qty": {
+     "value": 2.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "sugar",
+    "raw": "ek kilo cheeni",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "toor dal",
+    "raw": "aadha kilo toor dal",
+    "brand": null,
+    "qty": {
+     "value": 0.5,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "mustard oil",
+    "raw": "1 litre sarson tel",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "l"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "eggs",
+    "raw": "1 darjan ande",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "dozen"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t043": [
+   {
+    "name": "mustard oil",
+    "raw": "sarson ka tel 1 litre",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "l"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t044": [
+   {
+    "name": "potato",
+    "raw": "haldiram aloo",
+    "brand": "Haldiram's",
+    "qty": null,
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "bhujia",
+    "raw": "bhujia 1 bada packet",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "pack"
+    },
+    "size_hint": "large",
+    "variant": null
+   }
+  ],
+  "t045": [
+   {
+    "name": "curd",
+    "raw": "dahi mat lana sirf",
+    "brand": null,
+    "qty": null,
+    "size_hint": null,
+    "variant": "mat lana sirf"
+   },
+   {
+    "name": "paneer",
+    "raw": "paneer 200 g",
+    "brand": null,
+    "qty": {
+     "value": 200.0,
+     "unit": "g"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t046": [
+   {
+    "name": "salt",
+    "raw": "namak",
+    "brand": null,
+    "qty": null,
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "turmeric powder",
+    "raw": "haldi",
+    "brand": null,
+    "qty": null,
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "cumin seeds",
+    "raw": "jeera",
+    "brand": null,
+    "qty": null,
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t047": [
+   {
+    "name": "spinach",
+    "raw": "palak 2 gaddi",
+    "brand": null,
+    "qty": {
+     "value": 2.0,
+     "unit": "bunch"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "methi leaves",
+    "raw": "methi 1 gaddi",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "bunch"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t048": [
+   {
+    "name": "tea",
+    "raw": "tata chai patti 250 gm",
+    "brand": "Tata",
+    "qty": {
+     "value": 250.0,
+     "unit": "g"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t049": [
+   {
+    "name": "coffee",
+    "raw": "nescafe chota 1",
+    "brand": "Nescafe",
+    "qty": {
+     "value": 1.0,
+     "unit": "pc"
+    },
+    "size_hint": "small",
+    "variant": null
+   },
+   {
+    "name": "n",
+    "raw": "n bru bada",
+    "brand": "Bru",
+    "qty": null,
+    "size_hint": "large",
+    "variant": null
+   }
+  ],
+  "t050": [
+   {
+    "name": "dhoodh",
+    "raw": "dhoodh 1 litre",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "l"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "butter",
+    "raw": "makhan 100 gm",
+    "brand": null,
+    "qty": {
+     "value": 100.0,
+     "unit": "g"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "curd",
+    "raw": "dahi 400 gm",
+    "brand": null,
+    "qty": {
+     "value": 400.0,
+     "unit": "g"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "bread",
+    "raw": "bread 1",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "eggs",
+    "raw": "ande 6",
+    "brand": null,
+    "qty": {
+     "value": 6.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "onion",
+    "raw": "pyaaz 1 kilo",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "tamatr",
+    "raw": "tamatr aadha kilo",
+    "brand": null,
+    "qty": {
+     "value": 0.5,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t051": [
+   {
+    "name": "tomato",
+    "raw": "2 kg tamatar nahi nahi",
+    "brand": null,
+    "qty": {
+     "value": 2.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": "nahi nahi"
+   }
+  ],
+  "t052": [
+   {
+    "name": "onion",
+    "raw": "pyaaz",
+    "brand": null,
+    "qty": null,
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "potato",
+    "raw": "aloo dono 2",
+    "brand": null,
+    "qty": {
+     "value": 2.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": "dono"
+   }
+  ],
+  "t053": [
+   {
+    "name": "bath soap",
+    "raw": "sabun 2",
+    "brand": null,
+    "qty": {
+     "value": 2.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "antiseptic liquid",
+    "raw": "dettol",
+    "brand": "Dettol",
+    "qty": null,
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "bath soap",
+    "raw": "1 lifebuoy",
+    "brand": "Lifebuoy",
+    "qty": {
+     "value": 1.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t054": [
+   {
+    "name": "namkeen",
+    "raw": "kurkure 10 packet chote",
+    "brand": "Kurkure",
+    "qty": {
+     "value": 10.0,
+     "unit": "pack"
+    },
+    "size_hint": "small",
+    "variant": null
+   }
+  ],
+  "t055": [
+   {
+    "name": "potato chips",
+    "raw": "lays 3 packet",
+    "brand": "Lay's",
+    "qty": {
+     "value": 3.0,
+     "unit": "pack"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "n",
+    "raw": "n thums up 2 litre",
+    "brand": "Thums Up",
+    "qty": {
+     "value": 2.0,
+     "unit": "l"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t056": [
+   {
+    "name": "chana dal",
+    "raw": "chana dal aadha kilo",
+    "brand": null,
+    "qty": {
+     "value": 0.5,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "rajma",
+    "raw": "rajma pav kilo",
+    "brand": null,
+    "qty": {
+     "value": 0.25,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "kabuli chana",
+    "raw": "kabuli chana 1 kilo",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t057": [
+   {
+    "name": "besan",
+    "raw": "besan 1 kg",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "sooji",
+    "raw": "suji aadha kilo",
+    "brand": null,
+    "qty": {
+     "value": 0.5,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "maida",
+    "raw": "maida 1 kg",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t058": [
+   {
+    "name": "poha",
+    "raw": "poha 1 kilo",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t059": [
+   {
+    "name": "milk",
+    "raw": "2 litre doodh",
+    "brand": null,
+    "qty": {
+     "value": 2.0,
+     "unit": "l"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "pav bread",
+    "raw": "1 pav",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "butter",
+    "raw": "makhan bhejo",
+    "brand": null,
+    "qty": null,
+    "size_hint": null,
+    "variant": "bhejo"
+   }
+  ],
+  "t060": [
+   {
+    "name": "pav bread",
+    "raw": "pav 1 packet",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "pack"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "green peas",
+    "raw": "pav kilo matar",
+    "brand": null,
+    "qty": {
+     "value": 0.25,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t061": [
+   {
+    "name": "coconut",
+    "raw": "nariyal 2",
+    "brand": null,
+    "qty": {
+     "value": 2.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "coconut",
+    "raw": "parachute nariyal",
+    "brand": null,
+    "qty": null,
+    "size_hint": null,
+    "variant": "parachute"
+   },
+   {
+    "name": "cooking oil",
+    "raw": "tel 1 bottle",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "bottle"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t062": [
+   {
+    "name": "paneer",
+    "raw": "mother dairy paneer 200 gram",
+    "brand": "Mother Dairy",
+    "qty": {
+     "value": 200.0,
+     "unit": "g"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "curd",
+    "raw": "dahi",
+    "brand": null,
+    "qty": null,
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t063": [
+   {
+    "name": "gold",
+    "raw": "amul gold 1 ltr",
+    "brand": "Amul",
+    "qty": {
+     "value": 1.0,
+     "unit": "l"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "toned milk",
+    "raw": "amul taaza 1 ltr",
+    "brand": "Amul",
+    "qty": {
+     "value": 1.0,
+     "unit": "l"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t064": [
+   {
+    "name": "cashews",
+    "raw": "sawa sau gram kaju",
+    "brand": null,
+    "qty": {
+     "value": 1.25,
+     "unit": "g"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "raisins",
+    "raw": "kishmish 100 g",
+    "brand": null,
+    "qty": {
+     "value": 100.0,
+     "unit": "g"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t065": [
+   {
+    "name": "bar",
+    "raw": "vim bar 3",
+    "brand": "Vim",
+    "qty": {
+     "value": 3.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "n scotch brite",
+    "raw": "n scotch brite 2",
+    "brand": null,
+    "qty": {
+     "value": 2.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "toothpaste",
+    "raw": "colgate 2 chote",
+    "brand": "Colgate",
+    "qty": {
+     "value": 2.0,
+     "unit": "pc"
+    },
+    "size_hint": "small",
+    "variant": null
+   }
+  ],
+  "t066": [
+   {
+    "name": "onion",
+    "raw": "rendu kilo ullipayalu",
+    "brand": null,
+    "qty": {
+     "value": 2.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "tomato",
+    "raw": "oka kilo tomatoes",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t067": [
+   {
+    "name": "milk",
+    "raw": "palu 1 litre",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "l"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "curd",
+    "raw": "perugu ara kilo",
+    "brand": null,
+    "qty": {
+     "value": 0.5,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t068": [
+   {
+    "name": "toor dal",
+    "raw": "kandi pappu 1 kg",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "moong dal",
+    "raw": "pesara pappu ara kg",
+    "brand": null,
+    "qty": {
+     "value": 0.5,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t069": [
+   {
+    "name": "eggs",
+    "raw": "gudlu oka dozen",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "dozen"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t070": [
+   {
+    "name": "sona masoori rice",
+    "raw": "sona masoori",
+    "brand": null,
+    "qty": null,
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "rice",
+    "raw": "biyyam 25 kg",
+    "brand": null,
+    "qty": {
+     "value": 25.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t071": [
+   {
+    "name": "kothimeera",
+    "raw": "kothimeera 2",
+    "brand": null,
+    "qty": {
+     "value": 2.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "green chilli",
+    "raw": "kattalu pachi mirchi 100 grams",
+    "brand": null,
+    "qty": {
+     "value": 100.0,
+     "unit": "g"
+    },
+    "size_hint": null,
+    "variant": "kattalu pachi"
+   }
+  ],
+  "t072": [
+   {
+    "name": "ginger",
+    "raw": "allam pavu kilo velluli pavu",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": "pavu velluli pavu"
+   }
+  ],
+  "t073": [
+   {
+    "name": "lady finger",
+    "raw": "bendakaya ara kilo",
+    "brand": null,
+    "qty": {
+     "value": 0.5,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "brinjal",
+    "raw": "vankaya oka kilo",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t074": [
+   {
+    "name": "potato",
+    "raw": "aloo 2 kg",
+    "brand": null,
+    "qty": {
+     "value": 2.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "onion",
+    "raw": "ullipayalu vaddu",
+    "brand": null,
+    "qty": null,
+    "size_hint": null,
+    "variant": "vaddu"
+   }
+  ],
+  "t075": [
+   {
+    "name": "milk",
+    "raw": "heritage milk 2 packets",
+    "brand": "Heritage",
+    "qty": {
+     "value": 2.0,
+     "unit": "pack"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "curd",
+    "raw": "heritage curd 1",
+    "brand": "Heritage",
+    "qty": {
+     "value": 1.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t076": [
+   {
+    "name": "sunflower oil",
+    "raw": "freedom sunflower",
+    "brand": "Freedom",
+    "qty": null,
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "cooking oil",
+    "raw": "nune 1 litre",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "l"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t077": [
+   {
+    "name": "sugar",
+    "raw": "chakkera 2 kilo",
+    "brand": null,
+    "qty": {
+     "value": 2.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "kaadu kaadu",
+    "raw": "kaadu kaadu 1 kilo",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t078": [
+   {
+    "name": "banana",
+    "raw": "aratipandlu dozen",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "dozen"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t079": [
+   {
+    "name": "noodles",
+    "raw": "maggi 4 packets",
+    "brand": "Maggi",
+    "qty": {
+     "value": 4.0,
+     "unit": "pack"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "teesukura",
+    "raw": "teesukura",
+    "brand": null,
+    "qty": null,
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "potato chips",
+    "raw": "lays 2",
+    "brand": "Lay's",
+    "qty": {
+     "value": 2.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "kuda",
+    "raw": "kuda",
+    "brand": null,
+    "qty": null,
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t080": [
+   {
+    "name": "salt",
+    "raw": "uppu 1 kg",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "pasupu",
+    "raw": "pasupu chinna packet",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "pack"
+    },
+    "size_hint": "small",
+    "variant": null
+   }
+  ],
+  "t081": [
+   {
+    "name": "milk",
+    "raw": "moodu litres palu",
+    "brand": null,
+    "qty": {
+     "value": 3.0,
+     "unit": "l"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "curd",
+    "raw": "rendu packets perugu",
+    "brand": null,
+    "qty": {
+     "value": 2.0,
+     "unit": "pack"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t082": [
+   {
+    "name": "tomatolu okatinnara",
+    "raw": "tomatolu okatinnara kilo",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t083": [
+   {
+    "name": "detergent powder",
+    "raw": "pedda surf excel packet okati",
+    "brand": "Surf Excel",
+    "qty": {
+     "value": 1.0,
+     "unit": "pack"
+    },
+    "size_hint": "large",
+    "variant": null
+   }
+  ],
+  "t084": [
+   {
+    "name": "kobbari kaya",
+    "raw": "kobbari kaya rendu",
+    "brand": null,
+    "qty": {
+     "value": 2.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "curry leaves",
+    "raw": "karivepaku konchem",
+    "brand": null,
+    "qty": null,
+    "size_hint": null,
+    "variant": "konchem"
+   }
+  ],
+  "t085": [
+   {
+    "name": "dosa pindi",
+    "raw": "dosa pindi 1 kg",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "sooji",
+    "raw": "idli rava ara kilo",
+    "brand": null,
+    "qty": {
+     "value": 0.5,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": "idli"
+   },
+   {
+    "name": "milk",
+    "raw": "palu 2 packets",
+    "brand": null,
+    "qty": {
+     "value": 2.0,
+     "unit": "pack"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "eggs",
+    "raw": "gudlu 6",
+    "brand": null,
+    "qty": {
+     "value": 6.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "kothimeera",
+    "raw": "kothimeera",
+    "brand": null,
+    "qty": null,
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t086": [
+   {
+    "name": "milk",
+    "raw": "nandini haalu 2 packet",
+    "brand": "Nandini",
+    "qty": {
+     "value": 2.0,
+     "unit": "pack"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "curd",
+    "raw": "nandini mosaru ondu",
+    "brand": "Nandini",
+    "qty": {
+     "value": 1.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t087": [
+   {
+    "name": "onion",
+    "raw": "eerulli ondu kilo",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "tamaate",
+    "raw": "tamaate ardha kilo",
+    "brand": null,
+    "qty": {
+     "value": 0.5,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t088": [
+   {
+    "name": "toor dal",
+    "raw": "togari bele 1 kg",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "moong dal",
+    "raw": "hesaru bele kaal kilo",
+    "brand": null,
+    "qty": {
+     "value": 0.25,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t089": [
+   {
+    "name": "eggs",
+    "raw": "motte ondu dozen",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "dozen"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "bread",
+    "raw": "bread ondu",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t090": [
+   {
+    "name": "rice",
+    "raw": "akki 10 kg",
+    "brand": null,
+    "qty": {
+     "value": 10.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "sugar",
+    "raw": "sakkare 2 kg",
+    "brand": null,
+    "qty": {
+     "value": 2.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t091": [
+   {
+    "name": "coriander leaves",
+    "raw": "kottambari soppu eradu",
+    "brand": null,
+    "qty": {
+     "value": 2.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "kattu",
+    "raw": "kattu",
+    "brand": null,
+    "qty": null,
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "green chilli",
+    "raw": "hasi menasinakai 100 gram",
+    "brand": null,
+    "qty": {
+     "value": 100.0,
+     "unit": "g"
+    },
+    "size_hint": null,
+    "variant": "hasi"
+   }
+  ],
+  "t092": [
+   {
+    "name": "potato",
+    "raw": "aalugadde 2 kilo",
+    "brand": null,
+    "qty": {
+     "value": 2.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "onion",
+    "raw": "eerulli beda",
+    "brand": null,
+    "qty": null,
+    "size_hint": null,
+    "variant": "beda"
+   }
+  ],
+  "t093": [
+   {
+    "name": "banana",
+    "raw": "baale hannu 1 dozen",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "dozen"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "sebu",
+    "raw": "sebu 1 kg",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t094": [
+   {
+    "name": "sooji",
+    "raw": "mtr rava idli mix 2 packet",
+    "brand": "MTR",
+    "qty": {
+     "value": 2.0,
+     "unit": "pack"
+    },
+    "size_hint": null,
+    "variant": "idli mix"
+   }
+  ],
+  "t095": [
+   {
+    "name": "cooking oil",
+    "raw": "gold winner enne 1 litre",
+    "brand": "Gold Winner",
+    "qty": {
+     "value": 1.0,
+     "unit": "l"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t096": [
+   {
+    "name": "ginger",
+    "raw": "shunti 100 g",
+    "brand": null,
+    "qty": {
+     "value": 100.0,
+     "unit": "g"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "garlic",
+    "raw": "bellulli 200 g",
+    "brand": null,
+    "qty": {
+     "value": 200.0,
+     "unit": "g"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "kariberu",
+    "raw": "kariberu ondu",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "kattu",
+    "raw": "kattu",
+    "brand": null,
+    "qty": null,
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t097": [
+   {
+    "name": "ragi hittu",
+    "raw": "ragi hittu 1 kg",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t098": [
+   {
+    "name": "salt",
+    "raw": "uppu ondu packet",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "pack"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "sugar",
+    "raw": "sakkare eradu kilo",
+    "brand": null,
+    "qty": {
+     "value": 2.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "alla",
+    "raw": "alla mooru kilo",
+    "brand": null,
+    "qty": {
+     "value": 3.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t099": [
+   {
+    "name": "milk",
+    "raw": "haalu ardha litre",
+    "brand": null,
+    "qty": {
+     "value": 0.5,
+     "unit": "l"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t100": [
+   {
+    "name": "onion",
+    "raw": "eerulli",
+    "brand": null,
+    "qty": null,
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "potato",
+    "raw": "aalugadde eradu",
+    "brand": null,
+    "qty": {
+     "value": 2.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t101": [
+   {
+    "name": "onion",
+    "raw": "vengayam 1 kilo",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "tomato",
+    "raw": "thakkali arai kilo",
+    "brand": null,
+    "qty": {
+     "value": 0.5,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t102": [
+   {
+    "name": "milk",
+    "raw": "aavin paal 2 packet",
+    "brand": null,
+    "qty": {
+     "value": 2.0,
+     "unit": "pack"
+    },
+    "size_hint": null,
+    "variant": "aavin"
+   },
+   {
+    "name": "curd",
+    "raw": "thayir 1",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t103": [
+   {
+    "name": "toor dal",
+    "raw": "thuvaram paruppu 1 kg",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "toor dal",
+    "raw": "paasi paruppu kaal kilo",
+    "brand": null,
+    "qty": {
+     "value": 0.25,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": "paasi"
+   }
+  ],
+  "t104": [
+   {
+    "name": "eggs",
+    "raw": "muttai 1 dozen",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "dozen"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "bread",
+    "raw": "bread onnu",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t105": [
+   {
+    "name": "rice",
+    "raw": "ponni arisi 10 kg",
+    "brand": null,
+    "qty": {
+     "value": 10.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": "ponni"
+   }
+  ],
+  "t106": [
+   {
+    "name": "coriander leaves",
+    "raw": "kothamalli rendu",
+    "brand": null,
+    "qty": {
+     "value": 2.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "kattu",
+    "raw": "kattu",
+    "brand": null,
+    "qty": null,
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "green chilli",
+    "raw": "pachai milagai 100 g",
+    "brand": null,
+    "qty": {
+     "value": 100.0,
+     "unit": "g"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t107": [
+   {
+    "name": "ginger",
+    "raw": "inji kaal kilo",
+    "brand": null,
+    "qty": {
+     "value": 0.25,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "garlic",
+    "raw": "poondu kaal kilo",
+    "brand": null,
+    "qty": {
+     "value": 0.25,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t108": [
+   {
+    "name": "potato",
+    "raw": "urulai kizhangu 2 kg",
+    "brand": null,
+    "qty": {
+     "value": 2.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "onion",
+    "raw": "vengayam venaam",
+    "brand": null,
+    "qty": null,
+    "size_hint": null,
+    "variant": "venaam"
+   }
+  ],
+  "t109": [
+   {
+    "name": "idhayam nallennai",
+    "raw": "idhayam nallennai 1 litre",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "l"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t110": [
+   {
+    "name": "seeni",
+    "raw": "seeni 2 kilo",
+    "brand": null,
+    "qty": {
+     "value": 2.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "illa illa",
+    "raw": "illa illa 1 kilo",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "podhum",
+    "raw": "podhum",
+    "brand": null,
+    "qty": null,
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t111": [
+   {
+    "name": "vaazhaipazham",
+    "raw": "vaazhaipazham oru dozen",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "dozen"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t112": [
+   {
+    "name": "milk",
+    "raw": "arai litre paal",
+    "brand": null,
+    "qty": {
+     "value": 0.5,
+     "unit": "l"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "curd",
+    "raw": "thayir arai kilo",
+    "brand": null,
+    "qty": {
+     "value": 0.5,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "soft drink",
+    "raw": "moonu coke",
+    "brand": "Coca-Cola",
+    "qty": {
+     "value": 3.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t113": [
+   {
+    "name": "onion",
+    "raw": "1 kg onions",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "tomato",
+    "raw": "half kg tomatoes",
+    "brand": null,
+    "qty": {
+     "value": 0.5,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "coriander leaves",
+    "raw": "a bunch coriander",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "bunch"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t114": [
+   {
+    "name": "toned milk",
+    "raw": "2 packets amul taaza",
+    "brand": "Amul",
+    "qty": {
+     "value": 2.0,
+     "unit": "pack"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "eggs",
+    "raw": "one dozen eggs",
+    "brand": null,
+    "qty": {
+     "value": 1.0,
+     "unit": "dozen"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t115": [
+   {
+    "name": "atta",
+    "raw": "5 kg aashirvaad atta",
+    "brand": "Aashirvaad",
+    "qty": {
+     "value": 5.0,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "sunflower oil",
+    "raw": "1 litre fortune sunflower oil",
+    "brand": "Fortune",
+    "qty": {
+     "value": 1.0,
+     "unit": "l"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t116": [
+   {
+    "name": "detergent powder",
+    "raw": "one big surf excel",
+    "brand": "Surf Excel",
+    "qty": {
+     "value": 1.0,
+     "unit": "pc"
+    },
+    "size_hint": "large",
+    "variant": null
+   },
+   {
+    "name": "bars",
+    "raw": "2 vim bars",
+    "brand": "Vim",
+    "qty": {
+     "value": 2.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t117": [
+   {
+    "name": "soft drink",
+    "raw": "coke 2 litres",
+    "brand": "Coca-Cola",
+    "qty": {
+     "value": 2.0,
+     "unit": "l"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "potato chips",
+    "raw": "lays 3 packets",
+    "brand": "Lay's",
+    "qty": {
+     "value": 3.0,
+     "unit": "pack"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "bhujia",
+    "raw": "haldiram's bhujia 1",
+    "brand": "Haldiram's",
+    "qty": {
+     "value": 1.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t118": [
+   {
+    "name": "curd",
+    "raw": "curd 400 g",
+    "brand": null,
+    "qty": {
+     "value": 400.0,
+     "unit": "g"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "paneer",
+    "raw": "paneer 200 g",
+    "brand": null,
+    "qty": {
+     "value": 200.0,
+     "unit": "g"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "no butter",
+    "raw": "no butter",
+    "brand": null,
+    "qty": null,
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t119": [
+   {
+    "name": "green chilli",
+    "raw": "quarter kg green chillies",
+    "brand": null,
+    "qty": {
+     "value": 0.25,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "ginger",
+    "raw": "half kg ginger",
+    "brand": null,
+    "qty": {
+     "value": 0.5,
+     "unit": "kg"
+    },
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "sorry",
+    "raw": "sorry",
+    "brand": null,
+    "qty": null,
+    "size_hint": null,
+    "variant": null
+   },
+   {
+    "name": "ginger",
+    "raw": "100 g ginger",
+    "brand": null,
+    "qty": {
+     "value": 100.0,
+     "unit": "g"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ],
+  "t120": [
+   {
+    "name": "bread",
+    "raw": "britannia bread small one",
+    "brand": "Britannia",
+    "qty": {
+     "value": 1.0,
+     "unit": "pc"
+    },
+    "size_hint": "small",
+    "variant": null
+   },
+   {
+    "name": "eggs",
+    "raw": "6 eggs",
+    "brand": null,
+    "qty": {
+     "value": 6.0,
+     "unit": "pc"
+    },
+    "size_hint": null,
+    "variant": null
+   }
+  ]
+ }
+}

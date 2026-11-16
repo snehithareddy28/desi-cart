@@ -1,0 +1,3028 @@
+[
+ {
+  "config": "full",
+  "lines": 220,
+  "product_acc": 0.986,
+  "amount_acc": 0.986,
+  "line_acc": 0.986,
+  "ask_rate": 0.045,
+  "confident_wrong": 0.014,
+  "list_acc": 0.977,
+  "searches_per_line": 1.0,
+  "errors": [
+   {
+    "id": "u096",
+    "text": "nune oka litre, bellam ara kilo",
+    "item": {
+     "name": "cooking oil",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Fortune Groundnut Oil (1 L) Rs 210",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.595,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0
+    },
+    "top": [
+     "Fortune Groundnut Oil (1 L) Rs 210",
+     "Freedom Refined Sunflower Oil (1 L) Rs 149",
+     "Fortune Sunlite Refined Sunflower Oil (1 L) Rs 155"
+    ]
+   },
+   {
+    "id": "u111",
+    "text": "enne ondu litre kodi",
+    "item": {
+     "name": "cooking oil",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Fortune Groundnut Oil (1 L) Rs 210",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.595,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0
+    },
+    "top": [
+     "Fortune Groundnut Oil (1 L) Rs 210",
+     "Freedom Refined Sunflower Oil (1 L) Rs 149",
+     "Fortune Sunlite Refined Sunflower Oil (1 L) Rs 155"
+    ]
+   },
+   {
+    "id": "u119",
+    "text": "ennai oru litre, sakkarai oru kilo",
+    "item": {
+     "name": "cooking oil",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Fortune Groundnut Oil (1 L) Rs 210",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.595,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0
+    },
+    "top": [
+     "Fortune Groundnut Oil (1 L) Rs 210",
+     "Freedom Refined Sunflower Oil (1 L) Rs 149",
+     "Fortune Sunlite Refined Sunflower Oil (1 L) Rs 155"
+    ]
+   }
+  ],
+  "view": "matcher"
+ },
+ {
+  "config": "-goto",
+  "lines": 220,
+  "product_acc": 0.986,
+  "amount_acc": 0.986,
+  "line_acc": 0.986,
+  "ask_rate": 0.045,
+  "confident_wrong": 0.014,
+  "list_acc": 0.977,
+  "searches_per_line": 1.0,
+  "errors": [
+   {
+    "id": "u096",
+    "text": "nune oka litre, bellam ara kilo",
+    "item": {
+     "name": "cooking oil",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Fortune Groundnut Oil (1 L) Rs 210",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.595,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0
+    },
+    "top": [
+     "Fortune Groundnut Oil (1 L) Rs 210",
+     "Freedom Refined Sunflower Oil (1 L) Rs 149",
+     "Fortune Sunlite Refined Sunflower Oil (1 L) Rs 155"
+    ]
+   },
+   {
+    "id": "u111",
+    "text": "enne ondu litre kodi",
+    "item": {
+     "name": "cooking oil",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Fortune Groundnut Oil (1 L) Rs 210",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.595,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0
+    },
+    "top": [
+     "Fortune Groundnut Oil (1 L) Rs 210",
+     "Freedom Refined Sunflower Oil (1 L) Rs 149",
+     "Fortune Sunlite Refined Sunflower Oil (1 L) Rs 155"
+    ]
+   },
+   {
+    "id": "u119",
+    "text": "ennai oru litre, sakkarai oru kilo",
+    "item": {
+     "name": "cooking oil",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Fortune Groundnut Oil (1 L) Rs 210",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.595,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0
+    },
+    "top": [
+     "Fortune Groundnut Oil (1 L) Rs 210",
+     "Freedom Refined Sunflower Oil (1 L) Rs 149",
+     "Fortune Sunlite Refined Sunflower Oil (1 L) Rs 155"
+    ]
+   }
+  ],
+  "view": "matcher"
+ },
+ {
+  "config": "-size",
+  "lines": 220,
+  "product_acc": 0.986,
+  "amount_acc": 0.982,
+  "line_acc": 0.982,
+  "ask_rate": 0.068,
+  "confident_wrong": 0.005,
+  "list_acc": 0.969,
+  "searches_per_line": 1.0,
+  "errors": [
+   {
+    "id": "u027",
+    "text": "ek kilo seb aur do darjan kele",
+    "item": {
+     "name": "apple",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Apple - Shimla (Seb) (4 pcs) Rs 140",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.2,
+     "goto": 0.0
+    },
+    "top": [
+     "Apple - Shimla (Seb) (4 pcs) Rs 140",
+     "Apple - Shimla (Seb) (1 kg) Rs 199"
+    ]
+   },
+   {
+    "id": "u096",
+    "text": "nune oka litre, bellam ara kilo",
+    "item": {
+     "name": "cooking oil",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Fortune Groundnut Oil (1 L) Rs 210",
+    "packs": 1,
+    "asked": true,
+    "scores": {
+     "name": 0.595,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0
+    },
+    "top": [
+     "Fortune Groundnut Oil (1 L) Rs 210",
+     "Freedom Refined Sunflower Oil (1 L) Rs 149",
+     "Fortune Sunlite Refined Sunflower Oil (1 L) Rs 155"
+    ]
+   },
+   {
+    "id": "u111",
+    "text": "enne ondu litre kodi",
+    "item": {
+     "name": "cooking oil",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Fortune Groundnut Oil (1 L) Rs 210",
+    "packs": 1,
+    "asked": true,
+    "scores": {
+     "name": 0.595,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0
+    },
+    "top": [
+     "Fortune Groundnut Oil (1 L) Rs 210",
+     "Freedom Refined Sunflower Oil (1 L) Rs 149",
+     "Fortune Sunlite Refined Sunflower Oil (1 L) Rs 155"
+    ]
+   },
+   {
+    "id": "u119",
+    "text": "ennai oru litre, sakkarai oru kilo",
+    "item": {
+     "name": "cooking oil",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Fortune Groundnut Oil (1 L) Rs 210",
+    "packs": 1,
+    "asked": true,
+    "scores": {
+     "name": 0.595,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0
+    },
+    "top": [
+     "Fortune Groundnut Oil (1 L) Rs 210",
+     "Freedom Refined Sunflower Oil (1 L) Rs 149",
+     "Fortune Sunlite Refined Sunflower Oil (1 L) Rs 155"
+    ]
+   }
+  ],
+  "view": "matcher"
+ },
+ {
+  "config": "-typeword",
+  "lines": 220,
+  "product_acc": 0.968,
+  "amount_acc": 0.968,
+  "line_acc": 0.968,
+  "ask_rate": 0.045,
+  "confident_wrong": 0.032,
+  "list_acc": 0.946,
+  "searches_per_line": 1.0,
+  "errors": [
+   {
+    "id": "u007",
+    "text": "paune do kilo tamatar",
+    "item": {
+     "name": "tomato",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.75,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Kissan Fresh Tomato Ketchup (950 g) Rs 179",
+    "packs": 2,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.914,
+     "goto": 0.0
+    },
+    "top": [
+     "Kissan Fresh Tomato Ketchup (950 g) Rs 179",
+     "Tomato - Hybrid (Tamatar) (1 kg) Rs 42",
+     "Tomato - Hybrid (Tamatar) (500 g) Rs 22"
+    ]
+   },
+   {
+    "id": "u008",
+    "text": "dedh kilo chini, sawa kilo atta",
+    "item": {
+     "name": "sugar",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.5,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Kellogg's Chocos - Sugar Coated (375 g) Rs 175",
+    "packs": 4,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0
+    },
+    "top": [
+     "Kellogg's Chocos - Sugar Coated (375 g) Rs 175",
+     "Sugar (Cheeni) (1 kg) Rs 46",
+     "Sugar (Cheeni) (5 kg) Rs 219"
+    ]
+   },
+   {
+    "id": "u059",
+    "text": "matar aadha kilo aur ek bhutta",
+    "item": {
+     "name": "sweet corn",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Kellogg's Corn Flakes Original (475 g) Rs 199",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.829,
+     "brand": 0.5,
+     "size": 0.5,
+     "goto": 0.0
+    },
+    "top": [
+     "Kellogg's Corn Flakes Original (475 g) Rs 199",
+     "Sweet Corn (Bhutta) (2 pcs) Rs 40"
+    ]
+   },
+   {
+    "id": "u077",
+    "text": "chai patti khatam ho gayi, ek packet le aao",
+    "item": {
+     "name": "tea",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Ginger Lemon Honey Tea Bags (25 bags) Rs 135",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.8,
+     "goto": 0.0
+    },
+    "top": [
+     "Ginger Lemon Honey Tea Bags (25 bags) Rs 135",
+     "Brooke Bond Red Label Tea (250 g) Rs 140",
+     "Brooke Bond Red Label Tea (500 g) Rs 270"
+    ]
+   },
+   {
+    "id": "u096",
+    "text": "nune oka litre, bellam ara kilo",
+    "item": {
+     "name": "cooking oil",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Fortune Groundnut Oil (1 L) Rs 210",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.595,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0
+    },
+    "top": [
+     "Fortune Groundnut Oil (1 L) Rs 210",
+     "Freedom Refined Sunflower Oil (1 L) Rs 149",
+     "Fortune Sunlite Refined Sunflower Oil (1 L) Rs 155"
+    ]
+   },
+   {
+    "id": "u111",
+    "text": "enne ondu litre kodi",
+    "item": {
+     "name": "cooking oil",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Fortune Groundnut Oil (1 L) Rs 210",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.595,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0
+    },
+    "top": [
+     "Fortune Groundnut Oil (1 L) Rs 210",
+     "Freedom Refined Sunflower Oil (1 L) Rs 149",
+     "Fortune Sunlite Refined Sunflower Oil (1 L) Rs 155"
+    ]
+   },
+   {
+    "id": "u119",
+    "text": "ennai oru litre, sakkarai oru kilo",
+    "item": {
+     "name": "cooking oil",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Fortune Groundnut Oil (1 L) Rs 210",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.595,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0
+    },
+    "top": [
+     "Fortune Groundnut Oil (1 L) Rs 210",
+     "Freedom Refined Sunflower Oil (1 L) Rs 149",
+     "Fortune Sunlite Refined Sunflower Oil (1 L) Rs 155"
+    ]
+   }
+  ],
+  "view": "matcher"
+ },
+ {
+  "config": "-fallback",
+  "lines": 220,
+  "product_acc": 0.986,
+  "amount_acc": 0.986,
+  "line_acc": 0.986,
+  "ask_rate": 0.045,
+  "confident_wrong": 0.014,
+  "list_acc": 0.977,
+  "searches_per_line": 1.0,
+  "errors": [
+   {
+    "id": "u096",
+    "text": "nune oka litre, bellam ara kilo",
+    "item": {
+     "name": "cooking oil",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Fortune Groundnut Oil (1 L) Rs 210",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.595,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0
+    },
+    "top": [
+     "Fortune Groundnut Oil (1 L) Rs 210",
+     "Freedom Refined Sunflower Oil (1 L) Rs 149",
+     "Fortune Sunlite Refined Sunflower Oil (1 L) Rs 155"
+    ]
+   },
+   {
+    "id": "u111",
+    "text": "enne ondu litre kodi",
+    "item": {
+     "name": "cooking oil",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Fortune Groundnut Oil (1 L) Rs 210",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.595,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0
+    },
+    "top": [
+     "Fortune Groundnut Oil (1 L) Rs 210",
+     "Freedom Refined Sunflower Oil (1 L) Rs 149",
+     "Fortune Sunlite Refined Sunflower Oil (1 L) Rs 155"
+    ]
+   },
+   {
+    "id": "u119",
+    "text": "ennai oru litre, sakkarai oru kilo",
+    "item": {
+     "name": "cooking oil",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Fortune Groundnut Oil (1 L) Rs 210",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.595,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0
+    },
+    "top": [
+     "Fortune Groundnut Oil (1 L) Rs 210",
+     "Freedom Refined Sunflower Oil (1 L) Rs 149",
+     "Fortune Sunlite Refined Sunflower Oil (1 L) Rs 155"
+    ]
+   }
+  ],
+  "view": "matcher"
+ },
+ {
+  "config": "fuzzy-name-only",
+  "lines": 220,
+  "product_acc": 0.941,
+  "amount_acc": 0.936,
+  "line_acc": 0.936,
+  "ask_rate": 0.032,
+  "confident_wrong": 0.064,
+  "list_acc": 0.891,
+  "searches_per_line": 1.0,
+  "errors": [
+   {
+    "id": "u005",
+    "text": "ek litre doodh, dahi bhi chahiye",
+    "item": {
+     "name": "milk",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.2,
+     "goto": 0.0
+    },
+    "top": [
+     "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+     "Nandini Toned Milk (Blue) (1 L) Rs 47",
+     "Nandini Toned Milk (Blue) (500 ml) Rs 24"
+    ]
+   },
+   {
+    "id": "u017",
+    "text": "do kilo aata, ek kilo cheeni, aadha kilo chai patti",
+    "item": {
+     "name": "tea",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 0.5,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Ginger Lemon Honey Tea Bags (25 bags) Rs 135",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.3,
+     "goto": 0.0
+    },
+    "top": [
+     "Ginger Lemon Honey Tea Bags (25 bags) Rs 135",
+     "Brooke Bond Red Label Tea (500 g) Rs 270",
+     "Brooke Bond Red Label Tea (250 g) Rs 140"
+    ]
+   },
+   {
+    "id": "u027",
+    "text": "ek kilo seb aur do darjan kele",
+    "item": {
+     "name": "apple",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Apple - Shimla (Seb) (4 pcs) Rs 140",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.2,
+     "goto": 0.0
+    },
+    "top": [
+     "Apple - Shimla (Seb) (4 pcs) Rs 140",
+     "Apple - Shimla (Seb) (1 kg) Rs 199"
+    ]
+   },
+   {
+    "id": "u041",
+    "text": "doodh do litre, dahi ek kilo, paneer 200 gram",
+    "item": {
+     "name": "milk",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.2,
+     "goto": 0.0
+    },
+    "top": [
+     "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+     "Cadbury Dairy Milk Chocolate (50 g) Rs 50",
+     "Nandini Toned Milk (Blue) (1 L) Rs 47"
+    ]
+   },
+   {
+    "id": "u047",
+    "text": "Lays do packet aur ek Kurkure",
+    "item": {
+     "name": "namkeen",
+     "raw": "",
+     "brand": "Kurkure",
+     "qty": {
+      "value": 1.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Haldiram's Aloo Bhujia (200 g) Rs 52",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.086,
+     "brand": 0.0,
+     "size": 0.8,
+     "goto": 0.0
+    },
+    "top": [
+     "Haldiram's Aloo Bhujia (200 g) Rs 52",
+     "Haldiram's Aloo Bhujia (400 g) Rs 99"
+    ]
+   },
+   {
+    "id": "u062",
+    "text": "ek Dairy Milk aur do Oreo",
+    "item": {
+     "name": "biscuits",
+     "raw": "",
+     "brand": "Oreo",
+     "qty": {
+      "value": 2.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Parle-G Glucose Biscuits (250 g) Rs 25",
+    "packs": 2,
+    "asked": false,
+    "scores": {
+     "name": 0.905,
+     "brand": 0.0,
+     "size": 0.8,
+     "goto": 0.0
+    },
+    "top": [
+     "Parle-G Glucose Biscuits (250 g) Rs 25",
+     "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+     "Parle-G Glucose Biscuits (800 g) Rs 78"
+    ]
+   },
+   {
+    "id": "u077",
+    "text": "chai patti khatam ho gayi, ek packet le aao",
+    "item": {
+     "name": "tea",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Ginger Lemon Honey Tea Bags (25 bags) Rs 135",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.8,
+     "goto": 0.0
+    },
+    "top": [
+     "Ginger Lemon Honey Tea Bags (25 bags) Rs 135",
+     "Brooke Bond Red Label Tea (250 g) Rs 140",
+     "Brooke Bond Red Label Tea (500 g) Rs 270"
+    ]
+   },
+   {
+    "id": "u088",
+    "text": "perugu oka packet, paalu rendu litres kavali",
+    "item": {
+     "name": "milk",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.2,
+     "goto": 0.0
+    },
+    "top": [
+     "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+     "Cadbury Dairy Milk Chocolate (50 g) Rs 50",
+     "Nandini Toned Milk (Blue) (1 L) Rs 47"
+    ]
+   },
+   {
+    "id": "u096",
+    "text": "nune oka litre, bellam ara kilo",
+    "item": {
+     "name": "cooking oil",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Fortune Groundnut Oil (1 L) Rs 210",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.595,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0
+    },
+    "top": [
+     "Fortune Groundnut Oil (1 L) Rs 210",
+     "Freedom Refined Sunflower Oil (1 L) Rs 149",
+     "Fortune Sunlite Refined Sunflower Oil (1 L) Rs 155"
+    ]
+   },
+   {
+    "id": "u100",
+    "text": "eradu kg eerulli mattu ondu litre haalu",
+    "item": {
+     "name": "milk",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.2,
+     "goto": 0.0
+    },
+    "top": [
+     "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+     "Nandini Toned Milk (Blue) (1 L) Rs 47",
+     "Nandini Toned Milk (Blue) (500 ml) Rs 24"
+    ]
+   },
+   {
+    "id": "u111",
+    "text": "enne ondu litre kodi",
+    "item": {
+     "name": "cooking oil",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Fortune Groundnut Oil (1 L) Rs 210",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.595,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0
+    },
+    "top": [
+     "Fortune Groundnut Oil (1 L) Rs 210",
+     "Freedom Refined Sunflower Oil (1 L) Rs 149",
+     "Fortune Sunlite Refined Sunflower Oil (1 L) Rs 155"
+    ]
+   },
+   {
+    "id": "u112",
+    "text": "oru kilo vengayam, rendu litre paal",
+    "item": {
+     "name": "milk",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.2,
+     "goto": 0.0
+    },
+    "top": [
+     "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+     "Cadbury Dairy Milk Chocolate (50 g) Rs 50",
+     "Nandini Toned Milk (Blue) (1 L) Rs 47"
+    ]
+   },
+   {
+    "id": "u119",
+    "text": "ennai oru litre, sakkarai oru kilo",
+    "item": {
+     "name": "cooking oil",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Fortune Groundnut Oil (1 L) Rs 210",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.595,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0
+    },
+    "top": [
+     "Fortune Groundnut Oil (1 L) Rs 210",
+     "Freedom Refined Sunflower Oil (1 L) Rs 149",
+     "Fortune Sunlite Refined Sunflower Oil (1 L) Rs 155"
+    ]
+   },
+   {
+    "id": "u122",
+    "text": "2 litres of milk and a dozen eggs",
+    "item": {
+     "name": "milk",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.2,
+     "goto": 0.0
+    },
+    "top": [
+     "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+     "Cadbury Dairy Milk Chocolate (50 g) Rs 50",
+     "Nandini Toned Milk (Blue) (1 L) Rs 47"
+    ]
+   }
+  ],
+  "view": "matcher"
+ },
+ {
+  "config": "search-top1",
+  "lines": 220,
+  "product_acc": 0.745,
+  "amount_acc": 0.741,
+  "line_acc": 0.741,
+  "ask_rate": 0.032,
+  "confident_wrong": 0.259,
+  "list_acc": 0.682,
+  "searches_per_line": 1.0,
+  "errors": [
+   {
+    "id": "u001",
+    "text": "do packet Amul Taaza, aadha kilo pyaaz, Maggi ka bada wala",
+    "item": {
+     "name": "onion",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 0.5,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Bingo Mad Angles Onion Rings (72 g) Rs 20",
+    "packs": 7,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.992,
+     "goto": 0.0
+    },
+    "top": [
+     "Bingo Mad Angles Onion Rings (72 g) Rs 20",
+     "Onion (Pyaz) (500 g) Rs 24",
+     "Onion (Pyaz) (1 kg) Rs 45"
+    ]
+   },
+   {
+    "id": "u002",
+    "text": "ek kilo aloo aur aadha kilo tamatar",
+    "item": {
+     "name": "potato",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Lay's Classic Salted Potato Chips (52 g) Rs 20",
+    "packs": 19,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.988,
+     "goto": 0.0
+    },
+    "top": [
+     "Lay's Classic Salted Potato Chips (52 g) Rs 20",
+     "Lay's Classic Salted Potato Chips (90 g) Rs 38",
+     "Potato (Aloo) (500 g) Rs 20"
+    ]
+   },
+   {
+    "id": "u002",
+    "text": "ek kilo aloo aur aadha kilo tamatar",
+    "item": {
+     "name": "tomato",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 0.5,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Kissan Fresh Tomato Ketchup (500 g) Rs 120",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0
+    },
+    "top": [
+     "Kissan Fresh Tomato Ketchup (500 g) Rs 120",
+     "Kissan Fresh Tomato Ketchup (950 g) Rs 179",
+     "Tomato - Hybrid (Tamatar) (500 g) Rs 22"
+    ]
+   },
+   {
+    "id": "u003",
+    "text": "pyaaz do kilo aloo teen kilo",
+    "item": {
+     "name": "onion",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Bingo Mad Angles Onion Rings (72 g) Rs 20",
+    "packs": 28,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.992,
+     "goto": 0.0
+    },
+    "top": [
+     "Bingo Mad Angles Onion Rings (72 g) Rs 20",
+     "Onion (Pyaz) (500 g) Rs 24",
+     "Onion (Pyaz) (1 kg) Rs 45"
+    ]
+   },
+   {
+    "id": "u003",
+    "text": "pyaaz do kilo aloo teen kilo",
+    "item": {
+     "name": "potato",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 3.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Lay's Classic Salted Potato Chips (52 g) Rs 20",
+    "packs": 58,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.995,
+     "goto": 0.0
+    },
+    "top": [
+     "Lay's Classic Salted Potato Chips (52 g) Rs 20",
+     "Lay's Classic Salted Potato Chips (90 g) Rs 38",
+     "Potato (Aloo) (500 g) Rs 20"
+    ]
+   },
+   {
+    "id": "u005",
+    "text": "ek litre doodh, dahi bhi chahiye",
+    "item": {
+     "name": "milk",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.2,
+     "goto": 0.0
+    },
+    "top": [
+     "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+     "Amul Taaza Toned Milk (500 ml) Rs 28",
+     "Amul Taaza Toned Milk (1 L) Rs 56"
+    ]
+   },
+   {
+    "id": "u006",
+    "text": "pav kilo adrak aur ladi pav",
+    "item": {
+     "name": "ginger",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 0.25,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Ginger Lemon Honey Tea Bags (25 bags) Rs 135",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.3,
+     "goto": 0.0
+    },
+    "top": [
+     "Ginger Lemon Honey Tea Bags (25 bags) Rs 135",
+     "Ginger (Adrak) (100 g) Rs 15",
+     "Ginger (Adrak) (250 g) Rs 34"
+    ]
+   },
+   {
+    "id": "u007",
+    "text": "paune do kilo tamatar",
+    "item": {
+     "name": "tomato",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.75,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Kissan Fresh Tomato Ketchup (500 g) Rs 120",
+    "packs": 4,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.857,
+     "goto": 0.0
+    },
+    "top": [
+     "Kissan Fresh Tomato Ketchup (500 g) Rs 120",
+     "Kissan Fresh Tomato Ketchup (950 g) Rs 179",
+     "Tomato - Hybrid (Tamatar) (500 g) Rs 22"
+    ]
+   },
+   {
+    "id": "u008",
+    "text": "dedh kilo chini, sawa kilo atta",
+    "item": {
+     "name": "sugar",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.5,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Kellogg's Chocos - Sugar Coated (375 g) Rs 175",
+    "packs": 4,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0
+    },
+    "top": [
+     "Kellogg's Chocos - Sugar Coated (375 g) Rs 175",
+     "Sugar (Cheeni) (1 kg) Rs 46",
+     "Sugar (Cheeni) (5 kg) Rs 219"
+    ]
+   },
+   {
+    "id": "u009",
+    "text": "teen nimbu, dhaniya, hari mirch 100 gram",
+    "item": {
+     "name": "lemon",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 3.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Ginger Lemon Honey Tea Bags (25 bags) Rs 135",
+    "packs": 3,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.3,
+     "goto": 0.0
+    },
+    "top": [
+     "Ginger Lemon Honey Tea Bags (25 bags) Rs 135",
+     "Lemon (Nimbu) (3 pcs) Rs 15",
+     "Lemon (Nimbu) (250 g) Rs 32"
+    ]
+   },
+   {
+    "id": "u012",
+    "text": "bhaiya 2 kilo pyaaz bhej do aur ek packet namak",
+    "item": {
+     "name": "onion",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Bingo Mad Angles Onion Rings (72 g) Rs 20",
+    "packs": 28,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.992,
+     "goto": 0.0
+    },
+    "top": [
+     "Bingo Mad Angles Onion Rings (72 g) Rs 20",
+     "Onion (Pyaz) (500 g) Rs 24",
+     "Onion (Pyaz) (1 kg) Rs 45"
+    ]
+   },
+   {
+    "id": "u015",
+    "text": "aadha litre doodh aur ek packet bread",
+    "item": {
+     "name": "milk",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 0.5,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.2,
+     "goto": 0.0
+    },
+    "top": [
+     "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+     "Amul Taaza Toned Milk (500 ml) Rs 28",
+     "Amul Taaza Toned Milk (1 L) Rs 56"
+    ]
+   },
+   {
+    "id": "u017",
+    "text": "do kilo aata, ek kilo cheeni, aadha kilo chai patti",
+    "item": {
+     "name": "sugar",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Kellogg's Chocos - Sugar Coated (375 g) Rs 175",
+    "packs": 3,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.875,
+     "goto": 0.0
+    },
+    "top": [
+     "Kellogg's Chocos - Sugar Coated (375 g) Rs 175",
+     "Sugar (Cheeni) (1 kg) Rs 46",
+     "Sugar (Cheeni) (5 kg) Rs 219"
+    ]
+   },
+   {
+    "id": "u017",
+    "text": "do kilo aata, ek kilo cheeni, aadha kilo chai patti",
+    "item": {
+     "name": "tea",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 0.5,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Ginger Lemon Honey Tea Bags (25 bags) Rs 135",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.3,
+     "goto": 0.0
+    },
+    "top": [
+     "Ginger Lemon Honey Tea Bags (25 bags) Rs 135",
+     "Brooke Bond Red Label Tea (250 g) Rs 140",
+     "Brooke Bond Red Label Tea (500 g) Rs 270"
+    ]
+   },
+   {
+    "id": "u027",
+    "text": "ek kilo seb aur do darjan kele",
+    "item": {
+     "name": "apple",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Apple - Shimla (Seb) (4 pcs) Rs 140",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.2,
+     "goto": 0.0
+    },
+    "top": [
+     "Apple - Shimla (Seb) (4 pcs) Rs 140",
+     "Apple - Shimla (Seb) (1 kg) Rs 199"
+    ]
+   },
+   {
+    "id": "u037",
+    "text": "lehsun 250 gram adrak 100 gram",
+    "item": {
+     "name": "ginger",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 100.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Ginger Lemon Honey Tea Bags (25 bags) Rs 135",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.3,
+     "goto": 0.0
+    },
+    "top": [
+     "Ginger Lemon Honey Tea Bags (25 bags) Rs 135",
+     "Ginger (Adrak) (100 g) Rs 15",
+     "Ginger (Adrak) (250 g) Rs 34"
+    ]
+   },
+   {
+    "id": "u041",
+    "text": "doodh do litre, dahi ek kilo, paneer 200 gram",
+    "item": {
+     "name": "milk",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.2,
+     "goto": 0.0
+    },
+    "top": [
+     "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+     "Amul Taaza Toned Milk (500 ml) Rs 28",
+     "Amul Taaza Toned Milk (1 L) Rs 56"
+    ]
+   },
+   {
+    "id": "u047",
+    "text": "Lays do packet aur ek Kurkure",
+    "item": {
+     "name": "namkeen",
+     "raw": "",
+     "brand": "Kurkure",
+     "qty": {
+      "value": 1.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Haldiram's Aloo Bhujia (200 g) Rs 52",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.086,
+     "brand": 0.0,
+     "size": 0.8,
+     "goto": 0.0
+    },
+    "top": [
+     "Haldiram's Aloo Bhujia (200 g) Rs 52",
+     "Haldiram's Aloo Bhujia (400 g) Rs 99"
+    ]
+   },
+   {
+    "id": "u056",
+    "text": "ek kilo pyaaz ek kilo aloo ek kilo tamatar",
+    "item": {
+     "name": "onion",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Bingo Mad Angles Onion Rings (72 g) Rs 20",
+    "packs": 14,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.992,
+     "goto": 0.0
+    },
+    "top": [
+     "Bingo Mad Angles Onion Rings (72 g) Rs 20",
+     "Onion (Pyaz) (500 g) Rs 24",
+     "Onion (Pyaz) (1 kg) Rs 45"
+    ]
+   },
+   {
+    "id": "u056",
+    "text": "ek kilo pyaaz ek kilo aloo ek kilo tamatar",
+    "item": {
+     "name": "potato",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Lay's Classic Salted Potato Chips (52 g) Rs 20",
+    "packs": 19,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.988,
+     "goto": 0.0
+    },
+    "top": [
+     "Lay's Classic Salted Potato Chips (52 g) Rs 20",
+     "Lay's Classic Salted Potato Chips (90 g) Rs 38",
+     "Potato (Aloo) (500 g) Rs 20"
+    ]
+   },
+   {
+    "id": "u056",
+    "text": "ek kilo pyaaz ek kilo aloo ek kilo tamatar",
+    "item": {
+     "name": "tomato",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Kissan Fresh Tomato Ketchup (500 g) Rs 120",
+    "packs": 2,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0
+    },
+    "top": [
+     "Kissan Fresh Tomato Ketchup (500 g) Rs 120",
+     "Kissan Fresh Tomato Ketchup (950 g) Rs 179",
+     "Tomato - Hybrid (Tamatar) (500 g) Rs 22"
+    ]
+   },
+   {
+    "id": "u057",
+    "text": "pyaaz aloo tamatar sab ek ek kilo",
+    "item": {
+     "name": "onion",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Bingo Mad Angles Onion Rings (72 g) Rs 20",
+    "packs": 14,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.992,
+     "goto": 0.0
+    },
+    "top": [
+     "Bingo Mad Angles Onion Rings (72 g) Rs 20",
+     "Onion (Pyaz) (500 g) Rs 24",
+     "Onion (Pyaz) (1 kg) Rs 45"
+    ]
+   },
+   {
+    "id": "u057",
+    "text": "pyaaz aloo tamatar sab ek ek kilo",
+    "item": {
+     "name": "potato",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Lay's Classic Salted Potato Chips (52 g) Rs 20",
+    "packs": 19,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.988,
+     "goto": 0.0
+    },
+    "top": [
+     "Lay's Classic Salted Potato Chips (52 g) Rs 20",
+     "Lay's Classic Salted Potato Chips (90 g) Rs 38",
+     "Potato (Aloo) (500 g) Rs 20"
+    ]
+   },
+   {
+    "id": "u057",
+    "text": "pyaaz aloo tamatar sab ek ek kilo",
+    "item": {
+     "name": "tomato",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Kissan Fresh Tomato Ketchup (500 g) Rs 120",
+    "packs": 2,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0
+    },
+    "top": [
+     "Kissan Fresh Tomato Ketchup (500 g) Rs 120",
+     "Kissan Fresh Tomato Ketchup (950 g) Rs 179",
+     "Tomato - Hybrid (Tamatar) (500 g) Rs 22"
+    ]
+   },
+   {
+    "id": "u062",
+    "text": "ek Dairy Milk aur do Oreo",
+    "item": {
+     "name": "biscuits",
+     "raw": "",
+     "brand": "Oreo",
+     "qty": {
+      "value": 2.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+    "packs": 2,
+    "asked": false,
+    "scores": {
+     "name": 0.905,
+     "brand": 0.0,
+     "size": 0.8,
+     "goto": 0.0
+    },
+    "top": [
+     "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+     "Parle-G Glucose Biscuits (250 g) Rs 25",
+     "Parle-G Glucose Biscuits (800 g) Rs 78"
+    ]
+   },
+   {
+    "id": "u064",
+    "text": "shahad ek bottle",
+    "item": {
+     "name": "honey",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "bottle"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Ginger Lemon Honey Tea Bags (25 bags) Rs 135",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.8,
+     "goto": 0.0
+    },
+    "top": [
+     "Ginger Lemon Honey Tea Bags (25 bags) Rs 135",
+     "Dabur Honey (250 g) Rs 120"
+    ]
+   },
+   {
+    "id": "u066",
+    "text": "teen packet doodh aur ek dahi ka dabba",
+    "item": {
+     "name": "milk",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 3.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+    "packs": 3,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.8,
+     "goto": 0.0
+    },
+    "top": [
+     "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+     "Amul Taaza Toned Milk (500 ml) Rs 28",
+     "Amul Taaza Toned Milk (1 L) Rs 56"
+    ]
+   },
+   {
+    "id": "u075",
+    "text": "kheera teen aur nimbu chaar",
+    "item": {
+     "name": "lemon",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 4.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Ginger Lemon Honey Tea Bags (25 bags) Rs 135",
+    "packs": 4,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.3,
+     "goto": 0.0
+    },
+    "top": [
+     "Ginger Lemon Honey Tea Bags (25 bags) Rs 135",
+     "Lemon (Nimbu) (3 pcs) Rs 15",
+     "Lemon (Nimbu) (250 g) Rs 32"
+    ]
+   },
+   {
+    "id": "u077",
+    "text": "chai patti khatam ho gayi, ek packet le aao",
+    "item": {
+     "name": "tea",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Ginger Lemon Honey Tea Bags (25 bags) Rs 135",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.8,
+     "goto": 0.0
+    },
+    "top": [
+     "Ginger Lemon Honey Tea Bags (25 bags) Rs 135",
+     "Brooke Bond Red Label Tea (250 g) Rs 140",
+     "Brooke Bond Red Label Tea (500 g) Rs 270"
+    ]
+   },
+   {
+    "id": "u085",
+    "text": "rendu packets paalu, ara kilo ullipayalu",
+    "item": {
+     "name": "milk",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+    "packs": 2,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.8,
+     "goto": 0.0
+    },
+    "top": [
+     "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+     "Amul Taaza Toned Milk (500 ml) Rs 28",
+     "Amul Taaza Toned Milk (1 L) Rs 56"
+    ]
+   },
+   {
+    "id": "u085",
+    "text": "rendu packets paalu, ara kilo ullipayalu",
+    "item": {
+     "name": "onion",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 0.5,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Bingo Mad Angles Onion Rings (72 g) Rs 20",
+    "packs": 7,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.992,
+     "goto": 0.0
+    },
+    "top": [
+     "Bingo Mad Angles Onion Rings (72 g) Rs 20",
+     "Onion (Pyaz) (500 g) Rs 24",
+     "Onion (Pyaz) (1 kg) Rs 45"
+    ]
+   },
+   {
+    "id": "u086",
+    "text": "oka kilo bangaladumpalu, ara kilo tomatoes",
+    "item": {
+     "name": "potato",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Lay's Classic Salted Potato Chips (52 g) Rs 20",
+    "packs": 19,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.988,
+     "goto": 0.0
+    },
+    "top": [
+     "Lay's Classic Salted Potato Chips (52 g) Rs 20",
+     "Lay's Classic Salted Potato Chips (90 g) Rs 38",
+     "Potato (Aloo) (500 g) Rs 20"
+    ]
+   },
+   {
+    "id": "u086",
+    "text": "oka kilo bangaladumpalu, ara kilo tomatoes",
+    "item": {
+     "name": "tomato",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 0.5,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Kissan Fresh Tomato Ketchup (500 g) Rs 120",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0
+    },
+    "top": [
+     "Kissan Fresh Tomato Ketchup (500 g) Rs 120",
+     "Kissan Fresh Tomato Ketchup (950 g) Rs 179",
+     "Tomato - Hybrid (Tamatar) (500 g) Rs 22"
+    ]
+   },
+   {
+    "id": "u088",
+    "text": "perugu oka packet, paalu rendu litres kavali",
+    "item": {
+     "name": "milk",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.2,
+     "goto": 0.0
+    },
+    "top": [
+     "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+     "Amul Taaza Toned Milk (500 ml) Rs 28",
+     "Amul Taaza Toned Milk (1 L) Rs 56"
+    ]
+   },
+   {
+    "id": "u091",
+    "text": "uppu, chakkera oka kilo",
+    "item": {
+     "name": "sugar",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Kellogg's Chocos - Sugar Coated (375 g) Rs 175",
+    "packs": 3,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.875,
+     "goto": 0.0
+    },
+    "top": [
+     "Kellogg's Chocos - Sugar Coated (375 g) Rs 175",
+     "Sugar (Cheeni) (1 kg) Rs 46",
+     "Sugar (Cheeni) (5 kg) Rs 219"
+    ]
+   },
+   {
+    "id": "u092",
+    "text": "allam paavu kilo, vellulli paavu kilo",
+    "item": {
+     "name": "ginger",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 0.25,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Ginger Lemon Honey Tea Bags (25 bags) Rs 135",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.3,
+     "goto": 0.0
+    },
+    "top": [
+     "Ginger Lemon Honey Tea Bags (25 bags) Rs 135",
+     "Ginger (Adrak) (100 g) Rs 15",
+     "Ginger (Adrak) (250 g) Rs 34"
+    ]
+   },
+   {
+    "id": "u094",
+    "text": "nimmakayalu aaru",
+    "item": {
+     "name": "lemon",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 6.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Ginger Lemon Honey Tea Bags (25 bags) Rs 135",
+    "packs": 6,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.3,
+     "goto": 0.0
+    },
+    "top": [
+     "Ginger Lemon Honey Tea Bags (25 bags) Rs 135",
+     "Lemon (Nimbu) (3 pcs) Rs 15",
+     "Lemon (Nimbu) (250 g) Rs 32"
+    ]
+   },
+   {
+    "id": "u100",
+    "text": "eradu kg eerulli mattu ondu litre haalu",
+    "item": {
+     "name": "onion",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Bingo Mad Angles Onion Rings (72 g) Rs 20",
+    "packs": 28,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.992,
+     "goto": 0.0
+    },
+    "top": [
+     "Bingo Mad Angles Onion Rings (72 g) Rs 20",
+     "Onion (Pyaz) (500 g) Rs 24",
+     "Onion (Pyaz) (1 kg) Rs 45"
+    ]
+   },
+   {
+    "id": "u100",
+    "text": "eradu kg eerulli mattu ondu litre haalu",
+    "item": {
+     "name": "milk",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.2,
+     "goto": 0.0
+    },
+    "top": [
+     "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+     "Amul Taaza Toned Milk (500 ml) Rs 28",
+     "Amul Taaza Toned Milk (1 L) Rs 56"
+    ]
+   },
+   {
+    "id": "u106",
+    "text": "aalugadde ondu kilo, tomato ardha kilo",
+    "item": {
+     "name": "potato",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Lay's Classic Salted Potato Chips (52 g) Rs 20",
+    "packs": 19,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.988,
+     "goto": 0.0
+    },
+    "top": [
+     "Lay's Classic Salted Potato Chips (52 g) Rs 20",
+     "Lay's Classic Salted Potato Chips (90 g) Rs 38",
+     "Potato (Aloo) (500 g) Rs 20"
+    ]
+   },
+   {
+    "id": "u106",
+    "text": "aalugadde ondu kilo, tomato ardha kilo",
+    "item": {
+     "name": "tomato",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 0.5,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Kissan Fresh Tomato Ketchup (500 g) Rs 120",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0
+    },
+    "top": [
+     "Kissan Fresh Tomato Ketchup (500 g) Rs 120",
+     "Kissan Fresh Tomato Ketchup (950 g) Rs 179",
+     "Tomato - Hybrid (Tamatar) (500 g) Rs 22"
+    ]
+   },
+   {
+    "id": "u108",
+    "text": "sakkare ondu kilo, bella kaal kilo",
+    "item": {
+     "name": "sugar",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Kellogg's Chocos - Sugar Coated (375 g) Rs 175",
+    "packs": 3,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.875,
+     "goto": 0.0
+    },
+    "top": [
+     "Kellogg's Chocos - Sugar Coated (375 g) Rs 175",
+     "Sugar (Cheeni) (1 kg) Rs 46",
+     "Sugar (Cheeni) (5 kg) Rs 219"
+    ]
+   },
+   {
+    "id": "u110",
+    "text": "shunti mattu bellulli kaal kilo",
+    "item": {
+     "name": "ginger",
+     "raw": "",
+     "brand": null,
+     "qty": null,
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Ginger Lemon Honey Tea Bags (25 bags) Rs 135",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.6,
+     "goto": 0.0
+    },
+    "top": [
+     "Ginger Lemon Honey Tea Bags (25 bags) Rs 135",
+     "Ginger (Adrak) (100 g) Rs 15",
+     "Ginger (Adrak) (250 g) Rs 34"
+    ]
+   },
+   {
+    "id": "u112",
+    "text": "oru kilo vengayam, rendu litre paal",
+    "item": {
+     "name": "onion",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Bingo Mad Angles Onion Rings (72 g) Rs 20",
+    "packs": 14,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.992,
+     "goto": 0.0
+    },
+    "top": [
+     "Bingo Mad Angles Onion Rings (72 g) Rs 20",
+     "Onion (Pyaz) (500 g) Rs 24",
+     "Onion (Pyaz) (1 kg) Rs 45"
+    ]
+   },
+   {
+    "id": "u112",
+    "text": "oru kilo vengayam, rendu litre paal",
+    "item": {
+     "name": "milk",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.2,
+     "goto": 0.0
+    },
+    "top": [
+     "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+     "Amul Taaza Toned Milk (500 ml) Rs 28",
+     "Amul Taaza Toned Milk (1 L) Rs 56"
+    ]
+   },
+   {
+    "id": "u113",
+    "text": "thakkali arai kilo, urulai kizhangu oru kilo",
+    "item": {
+     "name": "tomato",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 0.5,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Kissan Fresh Tomato Ketchup (500 g) Rs 120",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0
+    },
+    "top": [
+     "Kissan Fresh Tomato Ketchup (500 g) Rs 120",
+     "Kissan Fresh Tomato Ketchup (950 g) Rs 179",
+     "Tomato - Hybrid (Tamatar) (500 g) Rs 22"
+    ]
+   },
+   {
+    "id": "u113",
+    "text": "thakkali arai kilo, urulai kizhangu oru kilo",
+    "item": {
+     "name": "potato",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Lay's Classic Salted Potato Chips (52 g) Rs 20",
+    "packs": 19,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.988,
+     "goto": 0.0
+    },
+    "top": [
+     "Lay's Classic Salted Potato Chips (52 g) Rs 20",
+     "Lay's Classic Salted Potato Chips (90 g) Rs 38",
+     "Potato (Aloo) (500 g) Rs 20"
+    ]
+   },
+   {
+    "id": "u117",
+    "text": "inji, poondu, pachai milagai",
+    "item": {
+     "name": "ginger",
+     "raw": "",
+     "brand": null,
+     "qty": null,
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Ginger Lemon Honey Tea Bags (25 bags) Rs 135",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.6,
+     "goto": 0.0
+    },
+    "top": [
+     "Ginger Lemon Honey Tea Bags (25 bags) Rs 135",
+     "Ginger (Adrak) (100 g) Rs 15",
+     "Ginger (Adrak) (250 g) Rs 34"
+    ]
+   },
+   {
+    "id": "u119",
+    "text": "ennai oru litre, sakkarai oru kilo",
+    "item": {
+     "name": "sugar",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Kellogg's Chocos - Sugar Coated (375 g) Rs 175",
+    "packs": 3,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.875,
+     "goto": 0.0
+    },
+    "top": [
+     "Kellogg's Chocos - Sugar Coated (375 g) Rs 175",
+     "Sugar (Cheeni) (1 kg) Rs 46",
+     "Sugar (Cheeni) (5 kg) Rs 219"
+    ]
+   },
+   {
+    "id": "u121",
+    "text": "elumichai naalu",
+    "item": {
+     "name": "lemon",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 4.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Ginger Lemon Honey Tea Bags (25 bags) Rs 135",
+    "packs": 4,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.3,
+     "goto": 0.0
+    },
+    "top": [
+     "Ginger Lemon Honey Tea Bags (25 bags) Rs 135",
+     "Lemon (Nimbu) (3 pcs) Rs 15",
+     "Lemon (Nimbu) (250 g) Rs 32"
+    ]
+   },
+   {
+    "id": "u122",
+    "text": "2 litres of milk and a dozen eggs",
+    "item": {
+     "name": "milk",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 2.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.2,
+     "goto": 0.0
+    },
+    "top": [
+     "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+     "Amul Taaza Toned Milk (500 ml) Rs 28",
+     "Amul Taaza Toned Milk (1 L) Rs 56"
+    ]
+   },
+   {
+    "id": "u123",
+    "text": "half kg onions, 1 kg potatoes, 250 g green chillies",
+    "item": {
+     "name": "onion",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 0.5,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Bingo Mad Angles Onion Rings (72 g) Rs 20",
+    "packs": 7,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.992,
+     "goto": 0.0
+    },
+    "top": [
+     "Bingo Mad Angles Onion Rings (72 g) Rs 20",
+     "Onion (Pyaz) (500 g) Rs 24",
+     "Onion (Pyaz) (1 kg) Rs 45"
+    ]
+   },
+   {
+    "id": "u123",
+    "text": "half kg onions, 1 kg potatoes, 250 g green chillies",
+    "item": {
+     "name": "potato",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Lay's Classic Salted Potato Chips (52 g) Rs 20",
+    "packs": 19,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.988,
+     "goto": 0.0
+    },
+    "top": [
+     "Lay's Classic Salted Potato Chips (52 g) Rs 20",
+     "Lay's Classic Salted Potato Chips (90 g) Rs 38",
+     "Potato (Aloo) (500 g) Rs 20"
+    ]
+   },
+   {
+    "id": "u125",
+    "text": "5 kg atta, 1 litre sunflower oil",
+    "item": {
+     "name": "sunflower oil",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Fortune Sunlite Refined Sunflower Oil (1 L) Rs 155",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0
+    },
+    "top": [
+     "Fortune Sunlite Refined Sunflower Oil (1 L) Rs 155",
+     "Fortune Sunlite Refined Sunflower Oil (5 L) Rs 760",
+     "Freedom Refined Sunflower Oil (1 L) Rs 149"
+    ]
+   },
+   {
+    "id": "u129",
+    "text": "1kg tomatoes 1kg onions 500g ginger",
+    "item": {
+     "name": "tomato",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Kissan Fresh Tomato Ketchup (500 g) Rs 120",
+    "packs": 2,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0
+    },
+    "top": [
+     "Kissan Fresh Tomato Ketchup (500 g) Rs 120",
+     "Kissan Fresh Tomato Ketchup (950 g) Rs 179",
+     "Tomato - Hybrid (Tamatar) (500 g) Rs 22"
+    ]
+   },
+   {
+    "id": "u129",
+    "text": "1kg tomatoes 1kg onions 500g ginger",
+    "item": {
+     "name": "onion",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Bingo Mad Angles Onion Rings (72 g) Rs 20",
+    "packs": 14,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.992,
+     "goto": 0.0
+    },
+    "top": [
+     "Bingo Mad Angles Onion Rings (72 g) Rs 20",
+     "Onion (Pyaz) (500 g) Rs 24",
+     "Onion (Pyaz) (1 kg) Rs 45"
+    ]
+   },
+   {
+    "id": "u129",
+    "text": "1kg tomatoes 1kg onions 500g ginger",
+    "item": {
+     "name": "ginger",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 500.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Ginger Lemon Honey Tea Bags (25 bags) Rs 135",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.3,
+     "goto": 0.0
+    },
+    "top": [
+     "Ginger Lemon Honey Tea Bags (25 bags) Rs 135",
+     "Ginger (Adrak) (100 g) Rs 15",
+     "Ginger (Adrak) (250 g) Rs 34"
+    ]
+   }
+  ],
+  "view": "matcher"
+ },
+ {
+  "config": "full",
+  "lines": 220,
+  "product_acc": 0.982,
+  "amount_acc": 0.95,
+  "line_acc": 0.95,
+  "ask_rate": 0.045,
+  "confident_wrong": 0.045,
+  "list_acc": 0.899,
+  "searches_per_line": 1.05,
+  "errors": [
+   {
+    "id": "u012",
+    "text": "bhaiya 2 kilo pyaaz bhej do aur ek packet namak",
+    "item": {
+     "name": "salt",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Tata Salt (Namak) (1 kg) Rs 28",
+    "packs": 2,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.8,
+     "goto": 0.0
+    },
+    "top": [
+     "Tata Salt (Namak) (1 kg) Rs 28"
+    ]
+   },
+   {
+    "id": "u016",
+    "text": "char ande, ek pav makkhan",
+    "item": {
+     "name": "butter",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 0.25,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Nandini Butter (100 g) Rs 55",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.6,
+     "goto": 0.0
+    },
+    "top": [
+     "Nandini Butter (100 g) Rs 55",
+     "Amul Butter - Pasteurised (100 g) Rs 58",
+     "Amul Butter - Pasteurised (500 g) Rs 280"
+    ]
+   },
+   {
+    "id": "u040",
+    "text": "ek kilo paneer nahi, aadha kilo paneer",
+    "item": {
+     "name": "paneer",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 0.5,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Amul Fresh Paneer (1 kg) Rs 399",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.882,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0
+    },
+    "top": [
+     "Amul Fresh Paneer (1 kg) Rs 399",
+     "Milky Mist Paneer (500 g) Rs 215",
+     "Amul Fresh Paneer (200 g) Rs 88"
+    ]
+   },
+   {
+    "id": "u045",
+    "text": "Parle G ke do packet",
+    "item": {
+     "name": "biscuits",
+     "raw": "",
+     "brand": "Parle",
+     "qty": {
+      "value": 2.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Parle-G Glucose Biscuits (250 g) Rs 25",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.895,
+     "brand": 1.0,
+     "size": 0.0,
+     "goto": 0.0
+    },
+    "top": [
+     "Parle-G Glucose Biscuits (250 g) Rs 25",
+     "Parle-G Glucose Biscuits (800 g) Rs 78",
+     "Britannia Milk Bikis Biscuits (200 g) Rs 28"
+    ]
+   },
+   {
+    "id": "u057",
+    "text": "pyaaz aloo tamatar sab ek ek kilo",
+    "item": {
+     "name": "onion",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Onion (Pyaz) (500 g) Rs 24",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.6,
+     "goto": 0.0
+    },
+    "top": [
+     "Onion (Pyaz) (500 g) Rs 24",
+     "Onion - Small (Sambar Onion) (250 g) Rs 35",
+     "Onion (Pyaz) (1 kg) Rs 45"
+    ]
+   },
+   {
+    "id": "u057",
+    "text": "pyaaz aloo tamatar sab ek ek kilo",
+    "item": {
+     "name": "potato",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Potato (Aloo) (500 g) Rs 20",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.6,
+     "goto": 0.0
+    },
+    "top": [
+     "Potato (Aloo) (500 g) Rs 20",
+     "Potato (Aloo) (1 kg) Rs 38",
+     "Potato (Aloo) (2 kg) Rs 72"
+    ]
+   },
+   {
+    "id": "u057",
+    "text": "pyaaz aloo tamatar sab ek ek kilo",
+    "item": {
+     "name": "tomato",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Tomato - Hybrid (Tamatar) (500 g) Rs 22",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.5,
+     "goto": 0.0
+    },
+    "top": [
+     "Tomato - Hybrid (Tamatar) (500 g) Rs 22",
+     "Tomato - Country (Nati) (500 g) Rs 26",
+     "Tomato - Hybrid (Tamatar) (1 kg) Rs 42"
+    ]
+   },
+   {
+    "id": "u096",
+    "text": "nune oka litre, bellam ara kilo",
+    "item": {
+     "name": "cooking oil",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Fortune Groundnut Oil (1 L) Rs 210",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.595,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0
+    },
+    "top": [
+     "Fortune Groundnut Oil (1 L) Rs 210",
+     "Freedom Refined Sunflower Oil (1 L) Rs 149",
+     "Fortune Sunlite Refined Sunflower Oil (1 L) Rs 155"
+    ]
+   },
+   {
+    "id": "u111",
+    "text": "enne ondu litre kodi",
+    "item": {
+     "name": "cooking oil",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Fortune Groundnut Oil (1 L) Rs 210",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.595,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0
+    },
+    "top": [
+     "Fortune Groundnut Oil (1 L) Rs 210",
+     "Freedom Refined Sunflower Oil (1 L) Rs 149",
+     "Fortune Sunlite Refined Sunflower Oil (1 L) Rs 155"
+    ]
+   },
+   {
+    "id": "u119",
+    "text": "ennai oru litre, sakkarai oru kilo",
+    "item": {
+     "name": "cooking oil",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Fortune Groundnut Oil (1 L) Rs 210",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.595,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0
+    },
+    "top": [
+     "Fortune Groundnut Oil (1 L) Rs 210",
+     "Freedom Refined Sunflower Oil (1 L) Rs 149",
+     "Fortune Sunlite Refined Sunflower Oil (1 L) Rs 155"
+    ]
+   }
+  ],
+  "view": "e2e (rules parser)"
+ }
+]
