@@ -87,3 +87,23 @@ def test_baseline_never_asks():
     m = DesiCart(MockInstamart(), match_cfg=cfg).plan("aadha kilo pyaaz").matches[0]
     assert not m.needs_clarification
     assert m.chosen.name == "Bingo Mad Angles Onion Rings"   # what naive top-1 search picks
+
+
+def test_embed_score_uses_fixed_scale(monkeypatch):
+    # Fake model: 0.85 for the right title, 0.80 for the rest -> 0.5 and 0.0 on the fixed scale.
+    import desicart.embed as embed
+
+    monkeypatch.setattr(embed, "similarities", lambda q, titles: [0.85 if "Pyaz" in t else 0.80 for t in titles])
+    cfg = MatchConfig(use_embed=True)
+    m = DesiCart(MockInstamart(), match_cfg=cfg).plan("aadha kilo pyaaz").matches[0]
+    embeds = [c.scores["embed"] for c in m.candidates]
+    assert min(embeds) == 0.0 and max(embeds) == 0.5
+    assert m.chosen.name == "Onion (Pyaz)" and m.chosen.scores["embed"] == 0.5
+
+
+def test_top_products_counts_distinct_products():
+    from bench.eval_match import top_products
+
+    m = DesiCart(MockInstamart()).plan("2 litre doodh").matches[0]
+    top = top_products(m, 3)
+    assert m.chosen.product_id in top and len(top) <= 3

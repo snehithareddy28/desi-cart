@@ -6,6 +6,7 @@ Score each variation on four signals, all 0..1:
   brand  matches the brand said, or neutral if none was said
   size   how close packs x pack size gets to the quantity asked
   goto   the user has bought this product before
+  embed  (optional) multilingual embedding similarity of the list line to the title
 Optionally an LLM re-ranks the top few. Low confidence -> ask the user.
 """
 
@@ -72,10 +73,12 @@ class MatchConfig:
     use_typeword_penalty: bool = True
     use_fallback_query: bool = True
     use_rerank: bool = False          # LLM re-rank of the top candidates
+    use_embed: bool = False           # add multilingual-e5 similarity (needs the [embed] extra)
     w_name: float = 0.45
     w_brand: float = 0.20
     w_size: float = 0.20
     w_goto: float = 0.15
+    w_embed: float = 0.25
     clarify_below: float = 0.55
     allow_ask: bool = True            # baselines set False: a naive agent never asks
     tiebreak: str = "price"           # price | search (keep Swiggy's ranking order)
@@ -157,8 +160,28 @@ def _size_hint_fit(item: ParsedItem, cand: Candidate, pool: list[Candidate]) -> 
     return {"large": pos, "small": 1 - pos, "medium": 1 - abs(pos - 0.5) * 2}.get(item.size_hint, 0.6)
 
 
+def embed_query(item: ParsedItem) -> str:
+    """What gets embedded for the list line: the parsed query, plus the words actually said."""
+    q = item.query()
+    return f"{q}; {item.raw}" if item.raw and item.raw.lower() != q.lower() else q
+
+
+# Raw e5 cosines for grocery titles sit in ~0.75-0.91. A fixed scale (not per-pool min-max) keeps
+# "nothing here fits" pools low, so the matcher still asks instead of confidently guessing.
+EMBED_LO, EMBED_HI = 0.80, 0.90
+
+
+def embed_scores(item: ParsedItem, pool: list[Candidate]) -> list[float]:
+    """Embedding similarity of the list line to each title, scaled to 0..1."""
+    from .embed import similarities
+
+    sims = similarities(embed_query(item), [c.name for c in pool])
+    return [min(1.0, max(0.0, (s - EMBED_LO) / (EMBED_HI - EMBED_LO))) for s in sims]
+
+
 def score_pool(item: ParsedItem, pool: list[Candidate], cfg: MatchConfig, go_to_ids: set[str]) -> list[Candidate]:
-    for c in pool:
+    emb = embed_scores(item, pool) if cfg.use_embed and pool else [0.0] * len(pool)
+    for c, e in zip(pool, emb):
         n = name_score(item, c, cfg.use_typeword_penalty)
         b = brand_score(item, c)
         packs, fit = packs_needed(item.qty, c.pack, c.quantity_desc)
@@ -171,11 +194,15 @@ def score_pool(item: ParsedItem, pool: list[Candidate], cfg: MatchConfig, go_to_
             total += cfg.w_size * fit
         if cfg.use_goto:
             total += cfg.w_goto * g
+        if cfg.use_embed:
+            total += cfg.w_embed * e
         if not c.in_stock:
             total -= 1.0
         if item.brand and b == 0:
             total -= 0.15          # said a brand, this is a different one
         c.scores = {"name": round(n, 3), "brand": b, "size": round(fit, 3), "goto": g}
+        if cfg.use_embed:
+            c.scores["embed"] = round(e, 3)
         c.total = round(total, 4)
         c.packs = packs
     # Tie-break: higher score, then in-stock, then cheaper line total (1 x 12 eggs over 2 x 6 if cheaper).

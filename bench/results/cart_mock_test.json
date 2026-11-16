@@ -3,6 +3,7 @@
   "config": "full",
   "lines": 219,
   "product_acc": 0.954,
+  "product_acc@3": 0.959,
   "amount_acc": 0.954,
   "line_acc": 0.954,
   "ask_rate": 0.096,
@@ -297,9 +298,527 @@
   "view": "matcher"
  },
  {
+  "config": "full+embed",
+  "lines": 219,
+  "product_acc": 0.922,
+  "product_acc@3": 0.932,
+  "amount_acc": 0.922,
+  "line_acc": 0.922,
+  "ask_rate": 0.064,
+  "confident_wrong": 0.073,
+  "list_acc": 0.867,
+  "searches_per_line": 1.03,
+  "errors": [
+   {
+    "id": "t004",
+    "text": "4 pav aur 1 amul butter",
+    "item": {
+     "name": "pav",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 4.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Modern Ladi Pav (6 pcs) Rs 35",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.5,
+     "goto": 0.0,
+     "embed": 0.468
+    },
+    "top": [
+     "Modern Ladi Pav (6 pcs) Rs 35"
+    ]
+   },
+   {
+    "id": "t014",
+    "text": "fortune sunflower oil 1 litre",
+    "item": {
+     "name": "sunflower oil",
+     "raw": "",
+     "brand": "Fortune",
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Fortune Sunlite Refined Sunflower Oil (1 L) Rs 155",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 1.0,
+     "size": 1.0,
+     "goto": 0.0,
+     "embed": 1.0
+    },
+    "top": [
+     "Fortune Sunlite Refined Sunflower Oil (1 L) Rs 155",
+     "Fortune Groundnut Oil (1 L) Rs 210",
+     "Fortune Sunlite Refined Sunflower Oil (5 L) Rs 760"
+    ]
+   },
+   {
+    "id": "t019",
+    "text": "pyaaz 2 kilo aur ek packet onion rings bhi",
+    "item": {
+     "name": "onion rings",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Bingo Mad Angles Onion Rings (72 g) Rs 20",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.8,
+     "goto": 0.0,
+     "embed": 0.684
+    },
+    "top": [
+     "Bingo Mad Angles Onion Rings (72 g) Rs 20",
+     "Onion (Pyaz) (500 g) Rs 24",
+     "Onion (Pyaz) (1 kg) Rs 45"
+    ]
+   },
+   {
+    "id": "t020",
+    "text": "2 coke aur 1 sprite",
+    "item": {
+     "name": "soft drink",
+     "raw": "",
+     "brand": "Sprite",
+     "qty": {
+      "value": 1.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Coca-Cola Soft Drink (750 ml) Rs 40",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.896,
+     "brand": 0.0,
+     "size": 0.5,
+     "goto": 0.0,
+     "embed": 0.814
+    },
+    "top": [
+     "Coca-Cola Soft Drink (750 ml) Rs 40",
+     "Coca-Cola Soft Drink (2 L) Rs 90",
+     "Thums Up Soft Drink (750 ml) Rs 40"
+    ]
+   },
+   {
+    "id": "t021",
+    "text": "mother dairy full cream 1 litre n toned 2 packet",
+    "item": {
+     "name": "full cream milk",
+     "raw": "",
+     "brand": "Mother Dairy",
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Amul Gold Full Cream Milk (500 ml) Rs 35",
+    "packs": 2,
+    "asked": false,
+    "scores": {
+     "name": 0.9,
+     "brand": 0.0,
+     "size": 1.0,
+     "goto": 0.0,
+     "embed": 0.905
+    },
+    "top": [
+     "Amul Gold Full Cream Milk (500 ml) Rs 35",
+     "Amul Gold Full Cream Milk (1 L) Rs 70",
+     "Nandini Shubham Full Cream Milk (500 ml) Rs 30"
+    ]
+   },
+   {
+    "id": "t021",
+    "text": "mother dairy full cream 1 litre n toned 2 packet",
+    "item": {
+     "name": "toned milk",
+     "raw": "",
+     "brand": "Mother Dairy",
+     "qty": {
+      "value": 2.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Heritage Toned Milk (500 ml) Rs 27",
+    "packs": 2,
+    "asked": false,
+    "scores": {
+     "name": 0.876,
+     "brand": 0.0,
+     "size": 0.8,
+     "goto": 0.0,
+     "embed": 1.0
+    },
+    "top": [
+     "Heritage Toned Milk (500 ml) Rs 27",
+     "Heritage Toned Milk (1 L) Rs 54",
+     "Amul Taaza Toned Milk (500 ml) Rs 28"
+    ]
+   },
+   {
+    "id": "t024",
+    "text": "parle g 5 packet britannia marie 2",
+    "item": {
+     "name": "marie biscuits",
+     "raw": "",
+     "brand": "Britannia",
+     "qty": {
+      "value": 2.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+    "packs": 2,
+    "asked": true,
+    "scores": {
+     "name": 0.463,
+     "brand": 1.0,
+     "size": 0.5,
+     "goto": 0.0,
+     "embed": 1.0
+    },
+    "top": [
+     "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+     "Britannia Good Day Cashew Cookies (200 g) Rs 38",
+     "Britannia White Sandwich Bread (400 g) Rs 45"
+    ]
+   },
+   {
+    "id": "t039",
+    "text": "maggi ketchup 1 bottle aur maggi 6",
+    "item": {
+     "name": "tomato ketchup",
+     "raw": "",
+     "brand": "Maggi",
+     "qty": {
+      "value": 1.0,
+      "unit": "bottle"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Kissan Fresh Tomato Ketchup (500 g) Rs 120",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.929,
+     "brand": 0.0,
+     "size": 0.8,
+     "goto": 0.0,
+     "embed": 0.62
+    },
+    "top": [
+     "Kissan Fresh Tomato Ketchup (500 g) Rs 120",
+     "Kissan Fresh Tomato Ketchup (950 g) Rs 179",
+     "Maggi 2-Minute Masala Noodles (70 g) Rs 14"
+    ]
+   },
+   {
+    "id": "t041",
+    "text": "rin bar 4, surf excel matic liquid 1 litre",
+    "item": {
+     "name": "liquid detergent",
+     "raw": "",
+     "brand": "Surf Excel",
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Surf Excel Easy Wash Detergent Powder (1 kg) Rs 132",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.76,
+     "brand": 1.0,
+     "size": 0.2,
+     "goto": 0.0,
+     "embed": 1.0
+    },
+    "top": [
+     "Surf Excel Easy Wash Detergent Powder (1 kg) Rs 132",
+     "Surf Excel Easy Wash Detergent Powder (3 kg) Rs 370",
+     "Vim Dishwash Liquid Gel Lemon (500 ml) Rs 99"
+    ]
+   },
+   {
+    "id": "t049",
+    "text": "nescafe chota wala 1 n bru bada",
+    "item": {
+     "name": "instant coffee",
+     "raw": "",
+     "brand": "Nescafe",
+     "qty": {
+      "value": 1.0,
+      "unit": "pc"
+     },
+     "size_hint": "small",
+     "variant": null
+    },
+    "chosen": "Bru Instant Coffee (100 g) Rs 205",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.95,
+     "brand": 0.0,
+     "size": 0.5,
+     "goto": 0.0,
+     "embed": 1.0
+    },
+    "top": [
+     "Bru Instant Coffee (100 g) Rs 205",
+     "Filter Coffee Powder (200 g) Rs 160"
+    ]
+   },
+   {
+    "id": "t060",
+    "text": "pav 1 packet aur pav kilo matar",
+    "item": {
+     "name": "pav",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Modern Ladi Pav (6 pcs) Rs 35",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.8,
+     "goto": 0.0,
+     "embed": 0.468
+    },
+    "top": [
+     "Modern Ladi Pav (6 pcs) Rs 35"
+    ]
+   },
+   {
+    "id": "t062",
+    "text": "mother dairy ka paneer 200 gram aur dahi bhi",
+    "item": {
+     "name": "paneer",
+     "raw": "",
+     "brand": "Mother Dairy",
+     "qty": {
+      "value": 200.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Milky Mist Paneer (200 g) Rs 90",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.867,
+     "brand": 0.0,
+     "size": 1.0,
+     "goto": 0.0,
+     "embed": 0.921
+    },
+    "top": [
+     "Milky Mist Paneer (200 g) Rs 90",
+     "Amul Fresh Paneer (200 g) Rs 88",
+     "Milky Mist Paneer (500 g) Rs 215"
+    ]
+   },
+   {
+    "id": "t064",
+    "text": "sawa sau gram kaju aur kishmish 100g",
+    "item": {
+     "name": "cashew",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 125.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Britannia Good Day Cashew Cookies (200 g) Rs 38",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.7,
+     "brand": 0.5,
+     "size": 0.4,
+     "goto": 0.0,
+     "embed": 0.486
+    },
+    "top": [
+     "Britannia Good Day Cashew Cookies (200 g) Rs 38"
+    ]
+   },
+   {
+    "id": "t085",
+    "text": "dosa pindi 1 kg, idli rava ara kilo, palu 2 packets, gudlu 6, kothimeera",
+    "item": {
+     "name": "idli rava",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 0.5,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Sooji / Rava (Bombay Rava) (500 g) Rs 34",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.666,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0,
+     "embed": 0.151
+    },
+    "top": [
+     "Sooji / Rava (Bombay Rava) (500 g) Rs 34",
+     "Sooji / Rava (Bombay Rava) (1 kg) Rs 64"
+    ]
+   },
+   {
+    "id": "t097",
+    "text": "ragi hittu 1 kg",
+    "item": {
+     "name": "ragi flour",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Maida (Refined Flour) (1 kg) Rs 52",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.626,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0,
+     "embed": 0.119
+    },
+    "top": [
+     "Maida (Refined Flour) (1 kg) Rs 52",
+     "Maida (Refined Flour) (500 g) Rs 30",
+     "Aashirvaad Shudh Chakki Atta (1 kg) Rs 62"
+    ]
+   },
+   {
+    "id": "t105",
+    "text": "ponni arisi 10 kg",
+    "item": {
+     "name": "ponni rice",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 10.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Daawat Rozana Basmati Rice (1 kg) Rs 119",
+    "packs": 10,
+    "asked": false,
+    "scores": {
+     "name": 0.649,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0,
+     "embed": 0.382
+    },
+    "top": [
+     "Daawat Rozana Basmati Rice (1 kg) Rs 119",
+     "Sona Masoori Raw Rice (Chawal) (5 kg) Rs 345",
+     "Sona Masoori Raw Rice (Chawal) (1 kg) Rs 72"
+    ]
+   },
+   {
+    "id": "t115",
+    "text": "need 5 kg Aashirvaad atta and 1 litre Fortune sunflower oil",
+    "item": {
+     "name": "sunflower oil",
+     "raw": "",
+     "brand": "Fortune",
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Fortune Sunlite Refined Sunflower Oil (1 L) Rs 155",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 1.0,
+     "size": 1.0,
+     "goto": 0.0,
+     "embed": 1.0
+    },
+    "top": [
+     "Fortune Sunlite Refined Sunflower Oil (1 L) Rs 155",
+     "Fortune Groundnut Oil (1 L) Rs 210",
+     "Fortune Sunlite Refined Sunflower Oil (5 L) Rs 760"
+    ]
+   }
+  ],
+  "view": "matcher"
+ },
+ {
   "config": "-goto",
   "lines": 219,
   "product_acc": 0.954,
+  "product_acc@3": 0.959,
   "amount_acc": 0.954,
   "line_acc": 0.954,
   "ask_rate": 0.096,
@@ -597,6 +1116,7 @@
   "config": "-size",
   "lines": 219,
   "product_acc": 0.968,
+  "product_acc@3": 0.973,
   "amount_acc": 0.959,
   "line_acc": 0.959,
   "ask_rate": 0.123,
@@ -864,6 +1384,7 @@
   "config": "-typeword",
   "lines": 219,
   "product_acc": 0.95,
+  "product_acc@3": 0.959,
   "amount_acc": 0.95,
   "line_acc": 0.95,
   "ask_rate": 0.087,
@@ -1190,6 +1711,7 @@
   "config": "-fallback",
   "lines": 219,
   "product_acc": 0.954,
+  "product_acc@3": 0.959,
   "amount_acc": 0.954,
   "line_acc": 0.954,
   "ask_rate": 0.096,
@@ -1487,6 +2009,7 @@
   "config": "fuzzy-name-only",
   "lines": 219,
   "product_acc": 0.858,
+  "product_acc@3": 0.881,
   "amount_acc": 0.849,
   "line_acc": 0.849,
   "ask_rate": 0.014,
@@ -2446,6 +2969,7 @@
   "config": "search-top1",
   "lines": 219,
   "product_acc": 0.653,
+  "product_acc@3": 0.886,
   "amount_acc": 0.644,
   "line_acc": 0.644,
   "ask_rate": 0.014,
@@ -4707,9 +5231,973 @@
   "view": "matcher"
  },
  {
+  "config": "embed-only",
+  "lines": 219,
+  "product_acc": 0.863,
+  "product_acc@3": 0.886,
+  "amount_acc": 0.854,
+  "line_acc": 0.854,
+  "ask_rate": 0.014,
+  "confident_wrong": 0.146,
+  "list_acc": 0.75,
+  "searches_per_line": 1.0,
+  "errors": [
+   {
+    "id": "t004",
+    "text": "4 pav aur 1 amul butter",
+    "item": {
+     "name": "pav",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 4.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Modern Ladi Pav (6 pcs) Rs 35",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.5,
+     "goto": 0.0,
+     "embed": 0.468
+    },
+    "top": [
+     "Modern Ladi Pav (6 pcs) Rs 35"
+    ]
+   },
+   {
+    "id": "t014",
+    "text": "fortune sunflower oil 1 litre",
+    "item": {
+     "name": "sunflower oil",
+     "raw": "",
+     "brand": "Fortune",
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Fortune Sunlite Refined Sunflower Oil (1 L) Rs 155",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 1.0,
+     "size": 1.0,
+     "goto": 0.0,
+     "embed": 1.0
+    },
+    "top": [
+     "Fortune Sunlite Refined Sunflower Oil (1 L) Rs 155",
+     "Fortune Sunlite Refined Sunflower Oil (5 L) Rs 760",
+     "Fortune Groundnut Oil (1 L) Rs 210"
+    ]
+   },
+   {
+    "id": "t016",
+    "text": "colgate bada wala 1",
+    "item": {
+     "name": "toothpaste",
+     "raw": "",
+     "brand": "Colgate",
+     "qty": {
+      "value": 1.0,
+      "unit": "pc"
+     },
+     "size_hint": "large",
+     "variant": null
+    },
+    "chosen": "Colgate ZigZag Toothbrush (1 pc) Rs 35",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.26,
+     "brand": 1.0,
+     "size": 1.0,
+     "goto": 0.0,
+     "embed": 1.0
+    },
+    "top": [
+     "Colgate ZigZag Toothbrush (1 pc) Rs 35",
+     "Colgate Strong Teeth Toothpaste (100 g) Rs 56",
+     "Colgate Strong Teeth Toothpaste (200 g) Rs 105"
+    ]
+   },
+   {
+    "id": "t017",
+    "text": "dettol sabun 3",
+    "item": {
+     "name": "bath soap",
+     "raw": "",
+     "brand": "Dettol",
+     "qty": {
+      "value": 3.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Lifebuoy Total 10 Soap (4 x 100 g) Rs 125",
+    "packs": 3,
+    "asked": false,
+    "scores": {
+     "name": 0.811,
+     "brand": 0.0,
+     "size": 0.5,
+     "goto": 0.0,
+     "embed": 0.711
+    },
+    "top": [
+     "Lifebuoy Total 10 Soap (4 x 100 g) Rs 125",
+     "Dove Cream Beauty Bathing Bar (125 g) Rs 70",
+     "Dove Cream Beauty Bathing Bar (3 x 125 g) Rs 189"
+    ]
+   },
+   {
+    "id": "t019",
+    "text": "pyaaz 2 kilo aur ek packet onion rings bhi",
+    "item": {
+     "name": "onion rings",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Bingo Mad Angles Onion Rings (72 g) Rs 20",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.8,
+     "goto": 0.0,
+     "embed": 0.684
+    },
+    "top": [
+     "Bingo Mad Angles Onion Rings (72 g) Rs 20",
+     "Onion (Pyaz) (500 g) Rs 24",
+     "Onion (Pyaz) (1 kg) Rs 45"
+    ]
+   },
+   {
+    "id": "t020",
+    "text": "2 coke aur 1 sprite",
+    "item": {
+     "name": "soft drink",
+     "raw": "",
+     "brand": "Sprite",
+     "qty": {
+      "value": 1.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Coca-Cola Soft Drink (750 ml) Rs 40",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.896,
+     "brand": 0.0,
+     "size": 0.5,
+     "goto": 0.0,
+     "embed": 0.814
+    },
+    "top": [
+     "Coca-Cola Soft Drink (750 ml) Rs 40",
+     "Coca-Cola Soft Drink (2 L) Rs 90",
+     "Thums Up Soft Drink (750 ml) Rs 40"
+    ]
+   },
+   {
+    "id": "t021",
+    "text": "mother dairy full cream 1 litre n toned 2 packet",
+    "item": {
+     "name": "full cream milk",
+     "raw": "",
+     "brand": "Mother Dairy",
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Amul Gold Full Cream Milk (500 ml) Rs 35",
+    "packs": 2,
+    "asked": false,
+    "scores": {
+     "name": 0.9,
+     "brand": 0.0,
+     "size": 1.0,
+     "goto": 0.0,
+     "embed": 0.905
+    },
+    "top": [
+     "Amul Gold Full Cream Milk (500 ml) Rs 35",
+     "Amul Gold Full Cream Milk (1 L) Rs 70",
+     "Nandini Shubham Full Cream Milk (500 ml) Rs 30"
+    ]
+   },
+   {
+    "id": "t021",
+    "text": "mother dairy full cream 1 litre n toned 2 packet",
+    "item": {
+     "name": "toned milk",
+     "raw": "",
+     "brand": "Mother Dairy",
+     "qty": {
+      "value": 2.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Heritage Toned Milk (500 ml) Rs 27",
+    "packs": 2,
+    "asked": false,
+    "scores": {
+     "name": 0.876,
+     "brand": 0.0,
+     "size": 0.8,
+     "goto": 0.0,
+     "embed": 1.0
+    },
+    "top": [
+     "Heritage Toned Milk (500 ml) Rs 27",
+     "Heritage Toned Milk (1 L) Rs 54",
+     "Amul Taaza Toned Milk (500 ml) Rs 28"
+    ]
+   },
+   {
+    "id": "t024",
+    "text": "parle g 5 packet britannia marie 2",
+    "item": {
+     "name": "marie biscuits",
+     "raw": "",
+     "brand": "Britannia",
+     "qty": {
+      "value": 2.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+    "packs": 2,
+    "asked": false,
+    "scores": {
+     "name": 0.763,
+     "brand": 1.0,
+     "size": 0.5,
+     "goto": 0.0,
+     "embed": 1.0
+    },
+    "top": [
+     "Britannia Milk Bikis Biscuits (200 g) Rs 28",
+     "Britannia Good Day Cashew Cookies (200 g) Rs 38",
+     "Britannia White Sandwich Bread (400 g) Rs 45"
+    ]
+   },
+   {
+    "id": "t035",
+    "text": "kela 1 darjan seb 1 kilo",
+    "item": {
+     "name": "apple",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Apple - Shimla (Seb) (4 pcs) Rs 140",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.2,
+     "goto": 0.0,
+     "embed": 0.558
+    },
+    "top": [
+     "Apple - Shimla (Seb) (4 pcs) Rs 140",
+     "Apple - Shimla (Seb) (1 kg) Rs 199"
+    ]
+   },
+   {
+    "id": "t037",
+    "text": "ghee 1 litre amul ka",
+    "item": {
+     "name": "ghee",
+     "raw": "",
+     "brand": "Amul",
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Amul Cheese Slices (200 g) Rs 145",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.246,
+     "brand": 1.0,
+     "size": 0.2,
+     "goto": 0.0,
+     "embed": 1.0
+    },
+    "top": [
+     "Amul Cheese Slices (200 g) Rs 145",
+     "Amul Pure Ghee (1 L) Rs 630",
+     "Amul Pure Ghee (500 ml) Rs 325"
+    ]
+   },
+   {
+    "id": "t039",
+    "text": "maggi ketchup 1 bottle aur maggi 6",
+    "item": {
+     "name": "tomato ketchup",
+     "raw": "",
+     "brand": "Maggi",
+     "qty": {
+      "value": 1.0,
+      "unit": "bottle"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Kissan Fresh Tomato Ketchup (500 g) Rs 120",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.929,
+     "brand": 0.0,
+     "size": 0.8,
+     "goto": 0.0,
+     "embed": 0.62
+    },
+    "top": [
+     "Kissan Fresh Tomato Ketchup (500 g) Rs 120",
+     "Kissan Fresh Tomato Ketchup (950 g) Rs 179",
+     "Maggi 2-Minute Masala Noodles (70 g) Rs 14"
+    ]
+   },
+   {
+    "id": "t041",
+    "text": "rin bar 4, surf excel matic liquid 1 litre",
+    "item": {
+     "name": "detergent bar",
+     "raw": "",
+     "brand": "Rin",
+     "qty": {
+      "value": 4.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Vim Dishwash Bar (3 x 200 g) Rs 55",
+    "packs": 4,
+    "asked": false,
+    "scores": {
+     "name": 0.59,
+     "brand": 0.0,
+     "size": 0.5,
+     "goto": 0.0,
+     "embed": 0.786
+    },
+    "top": [
+     "Vim Dishwash Bar (3 x 200 g) Rs 55",
+     "Dove Cream Beauty Bathing Bar (125 g) Rs 70",
+     "Dove Cream Beauty Bathing Bar (3 x 125 g) Rs 189"
+    ]
+   },
+   {
+    "id": "t041",
+    "text": "rin bar 4, surf excel matic liquid 1 litre",
+    "item": {
+     "name": "liquid detergent",
+     "raw": "",
+     "brand": "Surf Excel",
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Surf Excel Easy Wash Detergent Powder (1 kg) Rs 132",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.76,
+     "brand": 1.0,
+     "size": 0.2,
+     "goto": 0.0,
+     "embed": 1.0
+    },
+    "top": [
+     "Surf Excel Easy Wash Detergent Powder (1 kg) Rs 132",
+     "Surf Excel Easy Wash Detergent Powder (3 kg) Rs 370",
+     "Vim Dishwash Liquid Gel Lemon (500 ml) Rs 99"
+    ]
+   },
+   {
+    "id": "t049",
+    "text": "nescafe chota wala 1 n bru bada",
+    "item": {
+     "name": "instant coffee",
+     "raw": "",
+     "brand": "Nescafe",
+     "qty": {
+      "value": 1.0,
+      "unit": "pc"
+     },
+     "size_hint": "small",
+     "variant": null
+    },
+    "chosen": "Bru Instant Coffee (100 g) Rs 205",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.95,
+     "brand": 0.0,
+     "size": 0.5,
+     "goto": 0.0,
+     "embed": 1.0
+    },
+    "top": [
+     "Bru Instant Coffee (100 g) Rs 205",
+     "Filter Coffee Powder (200 g) Rs 160"
+    ]
+   },
+   {
+    "id": "t053",
+    "text": "sabun 2 dettol wala aur 1 lifebuoy",
+    "item": {
+     "name": "bath soap",
+     "raw": "",
+     "brand": "Dettol",
+     "qty": {
+      "value": 2.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Lifebuoy Total 10 Soap (4 x 100 g) Rs 125",
+    "packs": 2,
+    "asked": false,
+    "scores": {
+     "name": 0.811,
+     "brand": 0.0,
+     "size": 0.5,
+     "goto": 0.0,
+     "embed": 0.711
+    },
+    "top": [
+     "Lifebuoy Total 10 Soap (4 x 100 g) Rs 125",
+     "Dove Cream Beauty Bathing Bar (125 g) Rs 70",
+     "Dove Cream Beauty Bathing Bar (3 x 125 g) Rs 189"
+    ]
+   },
+   {
+    "id": "t054",
+    "text": "kurkure 10 packet chote wale",
+    "item": {
+     "name": "namkeen",
+     "raw": "",
+     "brand": "Kurkure",
+     "qty": {
+      "value": 10.0,
+      "unit": "pack"
+     },
+     "size_hint": "small",
+     "variant": null
+    },
+    "chosen": "Haldiram's Aloo Bhujia (200 g) Rs 52",
+    "packs": 10,
+    "asked": false,
+    "scores": {
+     "name": 0.086,
+     "brand": 0.0,
+     "size": 0.8,
+     "goto": 0.0,
+     "embed": 0.281
+    },
+    "top": [
+     "Haldiram's Aloo Bhujia (200 g) Rs 52",
+     "Haldiram's Aloo Bhujia (400 g) Rs 99"
+    ]
+   },
+   {
+    "id": "t060",
+    "text": "pav 1 packet aur pav kilo matar",
+    "item": {
+     "name": "pav",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Modern Ladi Pav (6 pcs) Rs 35",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.8,
+     "goto": 0.0,
+     "embed": 0.468
+    },
+    "top": [
+     "Modern Ladi Pav (6 pcs) Rs 35"
+    ]
+   },
+   {
+    "id": "t061",
+    "text": "nariyal 2 aur parachute nariyal tel 1 bottle",
+    "item": {
+     "name": "coconut oil",
+     "raw": "",
+     "brand": "Parachute",
+     "qty": {
+      "value": 1.0,
+      "unit": "bottle"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Fortune Groundnut Oil (1 L) Rs 210",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.61,
+     "brand": 0.0,
+     "size": 0.8,
+     "goto": 0.0,
+     "embed": 0.592
+    },
+    "top": [
+     "Fortune Groundnut Oil (1 L) Rs 210",
+     "Coconut (Nariyal) (1 pc) Rs 38",
+     "Fortune Kachi Ghani Mustard Oil (1 L) Rs 172"
+    ]
+   },
+   {
+    "id": "t062",
+    "text": "mother dairy ka paneer 200 gram aur dahi bhi",
+    "item": {
+     "name": "paneer",
+     "raw": "",
+     "brand": "Mother Dairy",
+     "qty": {
+      "value": 200.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Milky Mist Paneer (200 g) Rs 90",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.867,
+     "brand": 0.0,
+     "size": 1.0,
+     "goto": 0.0,
+     "embed": 0.921
+    },
+    "top": [
+     "Milky Mist Paneer (200 g) Rs 90",
+     "Milky Mist Paneer (500 g) Rs 215",
+     "Amul Fresh Paneer (200 g) Rs 88"
+    ]
+   },
+   {
+    "id": "t064",
+    "text": "sawa sau gram kaju aur kishmish 100g",
+    "item": {
+     "name": "cashew",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 125.0,
+      "unit": "g"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Britannia Good Day Cashew Cookies (200 g) Rs 38",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.4,
+     "goto": 0.0,
+     "embed": 0.486
+    },
+    "top": [
+     "Britannia Good Day Cashew Cookies (200 g) Rs 38"
+    ]
+   },
+   {
+    "id": "t065",
+    "text": "vim bar 3 n scotch brite 2\ncolgate 2 chote",
+    "item": {
+     "name": "toothpaste",
+     "raw": "",
+     "brand": "Colgate",
+     "qty": {
+      "value": 2.0,
+      "unit": "pc"
+     },
+     "size_hint": "small",
+     "variant": null
+    },
+    "chosen": "Colgate ZigZag Toothbrush (1 pc) Rs 35",
+    "packs": 2,
+    "asked": false,
+    "scores": {
+     "name": 0.26,
+     "brand": 1.0,
+     "size": 1.0,
+     "goto": 0.0,
+     "embed": 1.0
+    },
+    "top": [
+     "Colgate ZigZag Toothbrush (1 pc) Rs 35",
+     "Colgate Strong Teeth Toothpaste (100 g) Rs 56",
+     "Colgate Strong Teeth Toothpaste (200 g) Rs 105"
+    ]
+   },
+   {
+    "id": "t075",
+    "text": "heritage milk 2 packets, heritage curd 1",
+    "item": {
+     "name": "curd",
+     "raw": "",
+     "brand": "Heritage",
+     "qty": {
+      "value": 1.0,
+      "unit": "pc"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Heritage Toned Milk (500 ml) Rs 27",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.305,
+     "brand": 1.0,
+     "size": 0.5,
+     "goto": 0.0,
+     "embed": 0.471
+    },
+    "top": [
+     "Heritage Toned Milk (500 ml) Rs 27",
+     "Heritage Toned Milk (1 L) Rs 54",
+     "Nandini Curd (Mosaru) (500 g) Rs 30"
+    ]
+   },
+   {
+    "id": "t085",
+    "text": "dosa pindi 1 kg, idli rava ara kilo, palu 2 packets, gudlu 6, kothimeera",
+    "item": {
+     "name": "idli rava",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 0.5,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Sooji / Rava (Bombay Rava) (500 g) Rs 34",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.666,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0,
+     "embed": 0.151
+    },
+    "top": [
+     "Sooji / Rava (Bombay Rava) (500 g) Rs 34",
+     "Sooji / Rava (Bombay Rava) (1 kg) Rs 64"
+    ]
+   },
+   {
+    "id": "t093",
+    "text": "baale hannu 1 dozen sebu 1 kg",
+    "item": {
+     "name": "apple",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Apple - Shimla (Seb) (4 pcs) Rs 140",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 0.5,
+     "size": 0.2,
+     "goto": 0.0,
+     "embed": 0.558
+    },
+    "top": [
+     "Apple - Shimla (Seb) (4 pcs) Rs 140",
+     "Apple - Shimla (Seb) (1 kg) Rs 199"
+    ]
+   },
+   {
+    "id": "t094",
+    "text": "MTR rava idli mix 2 packet",
+    "item": {
+     "name": "rava idli mix",
+     "raw": "",
+     "brand": "MTR",
+     "qty": {
+      "value": 2.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Sooji / Rava (Bombay Rava) (500 g) Rs 34",
+    "packs": 2,
+    "asked": false,
+    "scores": {
+     "name": 0.242,
+     "brand": 0.0,
+     "size": 0.8,
+     "goto": 0.0,
+     "embed": 0.194
+    },
+    "top": [
+     "Sooji / Rava (Bombay Rava) (500 g) Rs 34",
+     "Sooji / Rava (Bombay Rava) (1 kg) Rs 64"
+    ]
+   },
+   {
+    "id": "t095",
+    "text": "gold winner enne 1 litre",
+    "item": {
+     "name": "cooking oil",
+     "raw": "",
+     "brand": "Gold Winner",
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Fortune Groundnut Oil (1 L) Rs 210",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.62,
+     "brand": 0.0,
+     "size": 1.0,
+     "goto": 0.0,
+     "embed": 0.489
+    },
+    "top": [
+     "Fortune Groundnut Oil (1 L) Rs 210",
+     "Fortune Kachi Ghani Mustard Oil (1 L) Rs 172",
+     "Fortune Sunlite Refined Sunflower Oil (1 L) Rs 155"
+    ]
+   },
+   {
+    "id": "t097",
+    "text": "ragi hittu 1 kg",
+    "item": {
+     "name": "ragi flour",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 1.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Maida (Refined Flour) (1 kg) Rs 52",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.626,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0,
+     "embed": 0.119
+    },
+    "top": [
+     "Maida (Refined Flour) (1 kg) Rs 52",
+     "Maida (Refined Flour) (500 g) Rs 30",
+     "Aashirvaad Shudh Chakki Atta (1 kg) Rs 62"
+    ]
+   },
+   {
+    "id": "t102",
+    "text": "aavin paal 2 packet thayir 1",
+    "item": {
+     "name": "milk",
+     "raw": "",
+     "brand": "Aavin",
+     "qty": {
+      "value": 2.0,
+      "unit": "pack"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Heritage Toned Milk (500 ml) Rs 27",
+    "packs": 2,
+    "asked": false,
+    "scores": {
+     "name": 0.829,
+     "brand": 0.0,
+     "size": 0.8,
+     "goto": 0.0,
+     "embed": 0.658
+    },
+    "top": [
+     "Heritage Toned Milk (500 ml) Rs 27",
+     "Heritage Toned Milk (1 L) Rs 54",
+     "Amul Taaza Toned Milk (500 ml) Rs 28"
+    ]
+   },
+   {
+    "id": "t105",
+    "text": "ponni arisi 10 kg",
+    "item": {
+     "name": "ponni rice",
+     "raw": "",
+     "brand": null,
+     "qty": {
+      "value": 10.0,
+      "unit": "kg"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Daawat Rozana Basmati Rice (1 kg) Rs 119",
+    "packs": 10,
+    "asked": false,
+    "scores": {
+     "name": 0.649,
+     "brand": 0.5,
+     "size": 1.0,
+     "goto": 0.0,
+     "embed": 0.382
+    },
+    "top": [
+     "Daawat Rozana Basmati Rice (1 kg) Rs 119",
+     "Sona Masoori Raw Rice (Chawal) (5 kg) Rs 345",
+     "Sona Masoori Raw Rice (Chawal) (1 kg) Rs 72"
+    ]
+   },
+   {
+    "id": "t109",
+    "text": "idhayam nallennai 1 litre",
+    "item": {
+     "name": "sesame oil",
+     "raw": "",
+     "brand": "Idhayam",
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Fortune Groundnut Oil (1 L) Rs 210",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 0.534,
+     "brand": 0.0,
+     "size": 1.0,
+     "goto": 0.0,
+     "embed": 0.735
+    },
+    "top": [
+     "Fortune Groundnut Oil (1 L) Rs 210",
+     "Freedom Refined Sunflower Oil (1 L) Rs 149",
+     "Fortune Kachi Ghani Mustard Oil (1 L) Rs 172"
+    ]
+   },
+   {
+    "id": "t115",
+    "text": "need 5 kg Aashirvaad atta and 1 litre Fortune sunflower oil",
+    "item": {
+     "name": "sunflower oil",
+     "raw": "",
+     "brand": "Fortune",
+     "qty": {
+      "value": 1.0,
+      "unit": "l"
+     },
+     "size_hint": null,
+     "variant": null
+    },
+    "chosen": "Fortune Sunlite Refined Sunflower Oil (1 L) Rs 155",
+    "packs": 1,
+    "asked": false,
+    "scores": {
+     "name": 1.0,
+     "brand": 1.0,
+     "size": 1.0,
+     "goto": 0.0,
+     "embed": 1.0
+    },
+    "top": [
+     "Fortune Sunlite Refined Sunflower Oil (1 L) Rs 155",
+     "Fortune Sunlite Refined Sunflower Oil (5 L) Rs 760",
+     "Fortune Groundnut Oil (1 L) Rs 210"
+    ]
+   }
+  ],
+  "view": "matcher"
+ },
+ {
   "config": "full",
   "lines": 219,
   "product_acc": 0.817,
+  "product_acc@3": 0.826,
   "amount_acc": 0.731,
   "line_acc": 0.731,
   "ask_rate": 0.046,
