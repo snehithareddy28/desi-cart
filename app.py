@@ -28,6 +28,10 @@ st.markdown("""
 .said {color:#6b7280; font-size:0.85rem;}
 </style>""", unsafe_allow_html=True)
 
+# Live Swiggy mode, speech and photo input are off unless DESICART_ENABLE_LIVE=1 is set.
+# The hosted demo never sets it, so it cannot reach Swiggy or spend API credits.
+PUBLIC_DEMO = os.environ.get("DESICART_ENABLE_LIVE", "") != "1"
+
 EXAMPLES = [
     "bhaiya do packet Amul Taaza, aadha kilo pyaaz, 1 dozen ande aur Maggi ka bada wala",
     "rendu litres paalu, ara kilo kandi pappu, kottimeera, uppu",
@@ -39,15 +43,22 @@ EXAMPLES = [
 # ------------------------------------------------------------------ sidebar
 with st.sidebar:
     st.header("Settings")
-    source = st.radio("Catalogue", ["Demo (offline)", "Live Swiggy Instamart"], index=0,
-                      help="Demo uses a small invented catalogue. Live uses your Swiggy account.")
-    live = source.startswith("Live")
-    has_llm = bool(os.environ.get("ANTHROPIC_API_KEY") or os.environ.get("OPENAI_API_KEY"))
-    parser = st.selectbox("Parser", ["rules", "llm+hints", "llm"], index=1 if has_llm else 0,
-                          help="rules: fast lexicon parser. llm: model parses. llm+hints: model fixes the rule draft.")
-    rerank = st.toggle("LLM re-rank of top picks", value=False, disabled=not has_llm)
-    if not has_llm:
-        st.caption("Add ANTHROPIC_API_KEY to .env to enable LLM parsing, photos and re-rank.")
+    if PUBLIC_DEMO:
+        st.info("Public demo. It uses a small invented catalogue and the rule-based parser. "
+                "Nothing here touches Swiggy or any account.")
+        live, has_llm, parser, rerank = False, False, "rules", False
+        st.caption("Run it locally with DESICART_ENABLE_LIVE=1 for live Instamart search, "
+                   "LLM parsing, speech and photo input. See the README.")
+    else:
+        source = st.radio("Catalogue", ["Demo (offline)", "Live Swiggy Instamart"], index=0,
+                          help="Demo uses a small invented catalogue. Live uses your Swiggy account.")
+        live = source.startswith("Live")
+        has_llm = bool(os.environ.get("ANTHROPIC_API_KEY") or os.environ.get("OPENAI_API_KEY"))
+        parser = st.selectbox("Parser", ["rules", "llm+hints", "llm"], index=1 if has_llm else 0,
+                              help="rules: fast lexicon parser. llm: model parses. llm+hints: model fixes the rule draft.")
+        rerank = st.toggle("LLM re-rank of top picks", value=False, disabled=not has_llm)
+        if not has_llm:
+            st.caption("Add ANTHROPIC_API_KEY to .env to enable LLM parsing, photos and re-rank.")
 
     address_id = None
     if live:
@@ -101,10 +112,15 @@ st.title("🛒 Desi Cart")
 st.caption("Say it the way you'd tell your kirana bhaiya. Hindi, Telugu, Kannada, Tamil, English, all mixed up.")
 
 dc = build_agent()
-tab_voice, tab_text, tab_photo = st.tabs(["🎙️ Speak", "⌨️ Type", "📷 Photo of list"])
 run_text, run_items, meta, t_asr = None, None, {}, 0.0
+if PUBLIC_DEMO:
+    tab_text = st.container()
+    tab_voice = tab_photo = None
+else:
+    tab_voice, tab_text, tab_photo = st.tabs(["🎙️ Speak", "⌨️ Type", "📷 Photo of list"])
 
-with tab_voice:
+if tab_voice is not None:
+  with tab_voice:
     audio = st.audio_input("Record your list")
     if audio is not None and st.button("Use this recording", type="primary"):
         t = time.perf_counter()
@@ -126,7 +142,8 @@ with tab_text:
     if st.button("Build cart", type="primary"):
         run_text = text
 
-with tab_photo:
+if tab_photo is not None:
+  with tab_photo:
     img = st.file_uploader("Photo of a handwritten list", type=["jpg", "jpeg", "png", "webp"])
     if img is not None and st.button("Read this list", type="primary", disabled=not has_llm):
         t = time.perf_counter()
@@ -158,7 +175,7 @@ if plan:
             "size": i.size_hint or "", "variant": i.variant or ""} for i in plan.items]),
             width="stretch", hide_index=True)
 
-    st.subheader("Your cart, before it goes to Swiggy")
+    st.subheader("Your cart" if PUBLIC_DEMO else "Your cart, before it goes to Swiggy")
     final = []
     for idx, m in enumerate(plan.matches):
         it = m.item
@@ -194,11 +211,12 @@ if plan:
 
     est = sum(c.price * n for _, c, n in final)
     st.markdown(f"**Estimated total: Rs {est:,.0f}** for {len(final)} lines")
-    if st.button("Add to my Instamart cart", type="primary", disabled=not final):
+    if st.button("Add to demo cart" if PUBLIC_DEMO else "Add to my Instamart cart", type="primary", disabled=not final):
         for m, c, n in final:
             m.chosen, m.packs, m.needs_clarification = c, n, False
         cart = dc.apply([m for m, _, _ in final], merge=True)
-        st.success("Added. Open the Swiggy app to review and pay.")
+        st.success("Added to the demo cart. In live mode this is your Instamart cart, and you pay in the Swiggy app."
+                   if PUBLIC_DEMO else "Added. Open the Swiggy app to review and pay.")
         st.dataframe(pd.DataFrame([{"item": i["itemName"], "pack": i.get("itemVariant", ""), "qty": i["quantity"]}
                                    for i in cart.get("items", [])]), hide_index=True, width="stretch")
         bill = cart.get("billBreakdown", {})

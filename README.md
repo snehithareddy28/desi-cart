@@ -22,21 +22,23 @@ Built on [Swiggy Builders Club](https://mcp.swiggy.com/builders/) (Instamart MCP
 git clone <this repo> && cd desi-cart
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[ui,dev]"
-pytest -q                                   # 25 tests
+pytest -q                                   # 27 tests
 desicart plan "aadha kilo pyaaz, 2 litre doodh, Maggi ka bada wala" --mock
-streamlit run app.py                        # pick "Demo (offline)" in the sidebar
+streamlit run app.py                        # opens in demo mode: invented catalogue, rule parser
 ```
+
+The app starts in demo mode by default. Demo mode cannot reach Swiggy and uses no API keys, which is also how the hosted demo runs.
 
 ## Live with your Swiggy account
 
 ```bash
-cp .env.example .env                        # add ANTHROPIC_API_KEY (and SARVAM_API_KEY for voice)
+cp .env.example .env                        # add ANTHROPIC_API_KEY (and SARVAM_API_KEY for voice); keeps DESICART_ENABLE_LIVE=1
 desicart login                              # opens Swiggy's page; you enter phone + OTP there
 desicart tools                              # confirms the live tool list
 desicart addresses                          # copy an address id
 desicart plan "do packet Nandini haalu, ara kilo ullipayalu" --address-id <id> --parser llm+hints
 desicart cart "..." --address-id <id>       # asks before touching your cart
-streamlit run app.py                        # pick "Live Swiggy Instamart"
+streamlit run app.py                        # with DESICART_ENABLE_LIVE=1, pick "Live Swiggy Instamart"
 ```
 
 Login runs OAuth 2.1 with PKCE against `http://localhost:8765/callback` (localhost is allowed for development without approval). Tokens are kept in `~/.desicart/tokens.json` with file mode 600. Your phone number and OTP are typed on Swiggy's page and never pass through this code.
