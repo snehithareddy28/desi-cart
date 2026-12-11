@@ -42,7 +42,7 @@ EXAMPLES = [
 
 # ------------------------------------------------------------------ sidebar
 with st.sidebar:
-    st.header("Settings")
+    st.header("About this demo" if PUBLIC_DEMO else "Settings")
     if PUBLIC_DEMO:
         st.info("Public demo. It uses a small invented catalogue and the rule-based parser. "
                 "Nothing here touches Swiggy or any account.")
@@ -80,8 +80,11 @@ with st.sidebar:
         if opts:
             address_id = opts[st.selectbox("Deliver to", list(opts))]
     st.divider()
-    st.caption("Desi Cart can only search, read and edit your cart. Checkout is blocked in code; "
-               "you review and pay in the Swiggy app.")
+    if not PUBLIC_DEMO:
+        st.caption("Desi Cart can only search, read and edit your cart. Checkout is blocked in code; "
+                   "you review and pay in the Swiggy app.")
+    st.caption("Built by [snehithareddy28](https://github.com/snehithareddy28) · "
+               "[Source on GitHub](https://github.com/snehithareddy28/desi-cart)")
 
 
 @st.cache_resource
@@ -179,8 +182,7 @@ if plan:
     final = []
     for idx, m in enumerate(plan.matches):
         it = m.item
-        with st.container():
-            st.markdown('<div class="line">', unsafe_allow_html=True)
+        with st.container(border=True):
             left, right = st.columns([3, 2])
             cls = "ask" if m.needs_clarification else ("ok" if m.confidence >= 0.7 else "mid")
             tag = "please pick" if m.needs_clarification else f"confidence {m.confidence:.2f}"
@@ -189,7 +191,6 @@ if plan:
                           unsafe_allow_html=True)
             if not m.candidates:
                 right.write("Nothing suitable on Instamart here.")
-                st.markdown("</div>", unsafe_allow_html=True)
                 continue
             options = m.candidates[:4]
             labels = [o.label() for o in options] + ["Skip this item"]
@@ -207,7 +208,6 @@ if plan:
                     **c.scores, "total": c.total, "in stock": c.in_stock, "ad": c.promoted}
                     for c in m.candidates]), width="stretch", hide_index=True)
                 st.caption(f"Ranking: {m.reason}")
-            st.markdown("</div>", unsafe_allow_html=True)
 
     est = sum(c.price * n for _, c, n in final)
     st.markdown(f"**Estimated total: Rs {est:,.0f}** for {len(final)} lines")
