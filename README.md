@@ -1,6 +1,46 @@
 # Desi Cart
 
-Say your grocery list the way you'd tell the kirana bhaiya, in any mix of Hindi, Telugu, Kannada, Tamil and English, and get the right Swiggy Instamart cart.
+**How reliably can an AI build an Indian grocery cart from a mixed-language list, and where does it fail?**
+
+Quick-commerce apps now take orders by voice and through AI assistants. What nobody publishes is how often the cart comes out wrong: the wrong product, the wrong pack size, or a confident pick where the system should have asked.
+
+Desi Cart is a benchmark for that question, plus a reference agent to run it on.
+
+- **A blind test set.** 120 grocery lists (219 items) in mixed Hindi, Telugu, Kannada, Tamil and English, written separately from the code and never used to tune it.
+- **Metrics that match what a shopper cares about.** Right product, right amount, how often the system asks, and **confident-wrong**: wrong, and it did not ask.
+- **A harness that compares systems on identical inputs.** Search results are recorded once and replayed, so every system sees the same catalogue.
+
+## Results so far
+
+Only rows that have been run are filled in. Nothing here is estimated.
+
+**Reading the list** (blind test, 120 lists):
+
+| system | item F1 | quantity | brand | whole list exact |
+|---|---|---|---|---|
+| Rule-based parser | 0.802 | 0.866 | 0.973 | 0.483 |
+| LLM parser (Claude Haiku 5.5) | 0.941 | 0.981 | 0.990 | 0.858 |
+| LLM correcting the rule parser (Claude Haiku 5.5) | 0.968 | 0.991 | 0.986 | 0.908 |
+| Open model, run locally | not run yet | | | |
+
+The Claude rows were run through the Claude Code CLI (`--provider claude-cli`), at a median of about 4.8 s per list; the rule parser is instant. Giving the model the rule parser's draft beats the model alone, most clearly on lists with pack-size hints (0.91 vs 0.64 exact) and the hardest lists (0.82 vs 0.68).
+
+The rule parser scores 0.982 item F1 on the lists it was built on and 0.802 on the blind set. That gap is the first finding: a lexicon overfits what it has seen. It fails on typos ("tamatr", "dhoodh"), "n" for "and", corrections mid-list ("nahi nahi, 2 kilo") and regional words.
+
+**Building the cart** (right product and right amount, per line):
+
+| system | status |
+|---|---|
+| Take the top search result | not run on the live catalogue yet |
+| Fuzzy name match only | not run on the live catalogue yet |
+| Desi Cart matcher, with one signal removed at a time | not run on the live catalogue yet |
+| Desi Cart matcher + LLM re-rank | not run on the live catalogue yet |
+
+The harness has been checked end to end on an invented offline catalogue (`bench/results/cart_mock_test.md`). Those numbers show that the evaluator works. They are not accuracy claims about any real catalogue, so they are not reported here.
+
+## The reference agent
+
+Say your grocery list the way you'd tell the kirana bhaiya, and get an Instamart cart.
 
 > "bhaiya do packet Amul Taaza, aadha kilo pyaaz, 1 dozen ande aur Maggi ka bada wala"
 > → Amul Taaza 500 ml × 2, Onion 500 g × 1, Eggs 6 pcs × 2, Maggi Pack of 8 × 1
@@ -40,6 +80,8 @@ desicart plan "do packet Nandini haalu, ara kilo ullipayalu" --address-id <id> -
 desicart cart "..." --address-id <id>       # asks before touching your cart
 streamlit run app.py                        # with DESICART_ENABLE_LIVE=1, pick "Live Swiggy Instamart"
 ```
+
+**No API keys? Use open models.** Set `DESICART_LLM_PROVIDER=local` to send parsing, photo reading and re-rank to any OpenAI-compatible server; the default is [Ollama](https://ollama.com) on this machine with `gemma3:4b` (`ollama pull gemma3:4b`). Set `DESICART_ASR_PROVIDER=whisper` for open-source Whisper on your CPU (`pip install -e ".[whisper]"`). See `.env.example`.
 
 Login runs OAuth 2.1 with PKCE against `http://localhost:8765/callback` (localhost is allowed for development without approval). Tokens are kept in `~/.desicart/tokens.json` with file mode 600. Your phone number and OTP are typed on Swiggy's page and never pass through this code.
 
@@ -84,12 +126,14 @@ python -m bench.eval_parse --split test          # rules only, free
 python -m bench.eval_parse --split test --llm    # adds llm and llm+hints
 ```
 
-Results so far (rules only; LLM rows appear when you run with `--llm`):
+Results so far (add `--provider claude-cli` to use a Claude login instead of an API key, or `--provider local` for an open model):
 
 | set | system | item F1 | qty acc | brand acc | whole list exact |
 |---|---|---|---|---|---|
 | dev (seen) | rules | 0.982 | 0.950 | 0.995 | 0.915 |
 | **blind test** | **rules** | **0.802** | **0.866** | **0.973** | **0.483** |
+| blind test | llm (Claude Haiku 5.5) | 0.941 | 0.981 | 0.990 | 0.858 |
+| blind test | llm+hints (Claude Haiku 5.5) | 0.968 | 0.991 | 0.986 | 0.908 |
 
 The gap is the point: the lexicon overfits what it was built on. Blind failures are typos ("tamatr", "dhoodh"), "n" for "and", corrections ("nahi nahi, 2 kilo"), and regional words it has never seen. The blind set is not used to tune the parser; if you change the parser because of its errors, write a fresh blind set before reporting.
 
@@ -137,3 +181,7 @@ See `.env.example`. Defaults: Anthropic `claude-haiku-5-5` for parsing (set `DES
 - Instamart's catalogue and stock change by area and hour; recorded searches keep evals fixed but go stale.
 - The Telugu, Kannada and Tamil lists should be reviewed by native speakers.
 - Sarvam's model names change; set `DESICART_ASR_MODEL` if the default is retired.
+
+## Credits
+
+Item pictures in the app are from Microsoft's [Fluent Emoji](https://github.com/microsoft/fluentui-emoji) (MIT licence), loaded from jsDelivr. The typeface is Plus Jakarta Sans, loaded from Google Fonts.

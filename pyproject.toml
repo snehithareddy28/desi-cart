@@ -19,6 +19,7 @@ dependencies = [
 ui = ["streamlit>=1.48", "pandas>=2.0"]
 openai = ["openai>=1.40"]
 embed = ["sentence-transformers>=3.0"]
+whisper = ["faster-whisper>=1.0"]
 dev = ["pytest>=8"]
 
 [project.scripts]

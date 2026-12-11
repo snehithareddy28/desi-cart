@@ -3350,10 +3350,10 @@
   }
  ],
  "system": "rules",
- "latency_p50_s": 0.0001,
- "latency_p95_s": 0.0003,
+ "latency_p50_s": 0.0,
+ "latency_p95_s": 0.0001,
  "tokens_total": 0,
- "wall_s": 0.1,
+ "wall_s": 0.0,
  "predictions": {
   "t001": [
    {

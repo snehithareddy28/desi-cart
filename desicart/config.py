@@ -25,9 +25,9 @@ def _f(name: str, default: float) -> float:
 
 @dataclass
 class Settings:
-    llm_provider: str = os.environ.get("DESICART_LLM_PROVIDER", "anthropic")   # anthropic | openai
+    llm_provider: str = os.environ.get("DESICART_LLM_PROVIDER", "anthropic")   # anthropic | openai | local | claude-cli
     llm_model: str = os.environ.get("DESICART_LLM_MODEL", "claude-haiku-5-5")
-    asr_provider: str = os.environ.get("DESICART_ASR_PROVIDER", "sarvam")      # sarvam | openai
+    asr_provider: str = os.environ.get("DESICART_ASR_PROVIDER", "sarvam")      # sarvam | openai | whisper
     asr_model: str = os.environ.get("DESICART_ASR_MODEL", "")
     swiggy_base: str = os.environ.get("SWIGGY_MCP_BASE", "https://mcp.swiggy.com")
     oauth_port: int = int(os.environ.get("DESICART_OAUTH_PORT", "8765"))
