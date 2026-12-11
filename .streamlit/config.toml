@@ -1,0 +1,12 @@
+# Palette for both themes; the page still follows the visitor's browser light/dark setting.
+[theme.light]
+primaryColor = "#0E7A43"
+backgroundColor = "#FBF7EF"
+secondaryBackgroundColor = "#F2EBDC"
+textColor = "#1E2A22"
+
+[theme.dark]
+primaryColor = "#3CCB7F"
+backgroundColor = "#101411"
+secondaryBackgroundColor = "#1A211C"
+textColor = "#ECEFE9"
